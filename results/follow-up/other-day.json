@@ -1,0 +1,265 @@
+{
+  "rule": "FOLLOW-UP: does sparse detection still agree with full scanning on the same material recorded on ANOTHER DAY?\n\nData: Khan et al., Zenodo 7696721 (CC BY 4.0), Exp_STEM_DayB_211images.zip. These images have NO defect markings, so this\nmeasures agreement between a sparse scan and the same detector's full scan. It does NOT measure accuracy.\n\nFixed before running (16 Dec 2026):\n - Images: 30 evenly spaced files of the 211 (sorted by name), one random pattern (seed 125). File 0 is used only to check that\n   the intensity conversion works and is never scored.\n - Intensity: the raw files use another scale, so measured pixels are shifted and stretched to the training images' median mean\n   (0.231) and spread (0.0933). Only measured pixels set this; adaptive uses its 20% first look. Nothing is retrained and every\n   locked threshold stays the same.\n - Main number: agreement F1 (4-pixel matching) of direct 50% with the full scan, bootstrap over images (5,000 draws).\n - Yardstick: the same code and conversion on the 18 marked test images, where accuracy against the markings is also reported.\nUsage: python accuracy/check_other_day.py path/to/DayB.zip [--one]",
+  "results": {
+    "marked test images": {
+      "adaptive 30%": {
+        "detections_per_image": 140.0,
+        "fewest": 119,
+        "most": 164,
+        "agree": {
+          "f1": 0.9213270142180094,
+          "ci": [
+            0.9149137291820479,
+            0.9277247640964033
+          ],
+          "lowest_image": 0.8993288590604027
+        },
+        "true": {
+          "f1": 0.9104534973097618,
+          "ci": [
+            0.9022313782314892,
+            0.9193098254292416
+          ],
+          "lowest_image": 0.8796992481203008
+        }
+      },
+      "adaptive 40%": {
+        "detections_per_image": 148.5,
+        "fewest": 126,
+        "most": 169,
+        "agree": {
+          "f1": 0.9552845528455285,
+          "ci": [
+            0.9505213146721959,
+            0.9600449520791946
+          ],
+          "lowest_image": 0.9369369369369369
+        },
+        "true": {
+          "f1": 0.9421456656056918,
+          "ci": [
+            0.9348731226348144,
+            0.9498029980328859
+          ],
+          "lowest_image": 0.9163636363636364
+        }
+      },
+      "adaptive 50%": {
+        "detections_per_image": 151.5,
+        "fewest": 128,
+        "most": 169,
+        "agree": {
+          "f1": 0.9775095995611629,
+          "ci": [
+            0.9742529599699304,
+            0.9807344534598412
+          ],
+          "lowest_image": 0.9634551495016611
+        },
+        "true": {
+          "f1": 0.9651722860318637,
+          "ci": [
+            0.9596354840573538,
+            0.9704967583414849
+          ],
+          "lowest_image": 0.9390681003584229
+        }
+      },
+      "direct 20%": {
+        "detections_per_image": 156.5,
+        "fewest": 133,
+        "most": 176,
+        "agree": {
+          "f1": 0.7019042534258765,
+          "ci": [
+            0.6847784531001289,
+            0.7192841938913268
+          ],
+          "lowest_image": 0.6223776223776224
+        },
+        "true": {
+          "f1": 0.6932227829848594,
+          "ci": [
+            0.676814044342693,
+            0.7112408289739339
+          ],
+          "lowest_image": 0.6293706293706294
+        }
+      },
+      "direct 30%": {
+        "detections_per_image": 155.0,
+        "fewest": 141,
+        "most": 175,
+        "agree": {
+          "f1": 0.8403663135212786,
+          "ci": [
+            0.827509294908814,
+            0.852747093608098
+          ],
+          "lowest_image": 0.7725631768953068
+        },
+        "true": {
+          "f1": 0.8283012004365223,
+          "ci": [
+            0.8139877617980611,
+            0.8422725816243929
+          ],
+          "lowest_image": 0.7638888888888888
+        }
+      },
+      "direct 40%": {
+        "detections_per_image": 153.0,
+        "fewest": 128,
+        "most": 165,
+        "agree": {
+          "f1": 0.9172021296126308,
+          "ci": [
+            0.9077503009936467,
+            0.9253234902332287
+          ],
+          "lowest_image": 0.8593155893536122
+        },
+        "true": {
+          "f1": 0.9066220238095238,
+          "ci": [
+            0.8956585904997071,
+            0.9168026702994487
+          ],
+          "lowest_image": 0.8581818181818182
+        }
+      },
+      "direct 50%": {
+        "detections_per_image": 151.5,
+        "fewest": 128,
+        "most": 167,
+        "agree": {
+          "f1": 0.9475229357798165,
+          "ci": [
+            0.9404603694477626,
+            0.9538801923203744
+          ],
+          "lowest_image": 0.9125475285171103
+        },
+        "true": {
+          "f1": 0.935861684327942,
+          "ci": [
+            0.9272865546956692,
+            0.9437376056919369
+          ],
+          "lowest_image": 0.8880866425992779
+        }
+      },
+      "direct 100%": {
+        "detections_per_image": 155.5,
+        "fewest": 133,
+        "most": 172,
+        "true": {
+          "f1": 0.9800548947849954,
+          "ci": [
+            0.9759792930155001,
+            0.9841328480459568
+          ],
+          "lowest_image": 0.9648562300319489
+        }
+      }
+    },
+    "other day": {
+      "adaptive 30%": {
+        "detections_per_image": 777.5,
+        "fewest": 254,
+        "most": 1047,
+        "agree": {
+          "f1": 0.4473437413802615,
+          "ci": [
+            0.4354619566843365,
+            0.45770908234888047
+          ],
+          "lowest_image": 0.3368421052631579
+        }
+      },
+      "adaptive 40%": {
+        "detections_per_image": 1022.0,
+        "fewest": 381,
+        "most": 1391,
+        "agree": {
+          "f1": 0.5460710011966494,
+          "ci": [
+            0.5341972302106713,
+            0.5563651111105338
+          ],
+          "lowest_image": 0.4090909090909091
+        }
+      },
+      "adaptive 50%": {
+        "detections_per_image": 1301.0,
+        "fewest": 587,
+        "most": 1778,
+        "agree": {
+          "f1": 0.6289373908982755,
+          "ci": [
+            0.6155299482532678,
+            0.6403153856670603
+          ],
+          "lowest_image": 0.44889779559118237
+        }
+      },
+      "direct 20%": {
+        "detections_per_image": 770.0,
+        "fewest": 404,
+        "most": 965,
+        "agree": {
+          "f1": 0.39936181333039916,
+          "ci": [
+            0.3872365569278081,
+            0.4095629371627732
+          ],
+          "lowest_image": 0.2650306748466258
+        }
+      },
+      "direct 30%": {
+        "detections_per_image": 1187.5,
+        "fewest": 618,
+        "most": 1514,
+        "agree": {
+          "f1": 0.5454863540937719,
+          "ci": [
+            0.5327872632028681,
+            0.5556746246696197
+          ],
+          "lowest_image": 0.3576287657920311
+        }
+      },
+      "direct 40%": {
+        "detections_per_image": 1206.0,
+        "fewest": 466,
+        "most": 1621,
+        "agree": {
+          "f1": 0.6044802240112006,
+          "ci": [
+            0.5963939750762157,
+            0.611258577491863
+          ],
+          "lowest_image": 0.4697833523375142
+        }
+      },
+      "direct 50%": {
+        "detections_per_image": 1284.0,
+        "fewest": 427,
+        "most": 1807,
+        "agree": {
+          "f1": 0.6564814710106414,
+          "ci": [
+            0.6491032207069659,
+            0.6629855185559135
+          ],
+          "lowest_image": 0.548926014319809
+        }
+      },
+      "direct 100%": {
+        "detections_per_image": 1823.0,
+        "fewest": 411,
+        "most": 2000
+      }
+    }
+  }
+}

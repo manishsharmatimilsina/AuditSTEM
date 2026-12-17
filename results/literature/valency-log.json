@@ -1,0 +1,1922 @@
+{
+ "about": "Every Valency MCP call made for this project on 16 December 2026, taken from the Claude Code session record. Abstracts are left out; titles and links are as Valency returned them.",
+ "calls": 37,
+ "calls_by_tool": {
+  "list_sources": 1,
+  "semantic_search_papers": 11,
+  "get_paper_by_id": 18,
+  "get_citing_papers": 2,
+  "find_similar_papers": 2,
+  "search_by_title": 1,
+  "search_by_abstract_batch": 1,
+  "export_papers_bibtex": 1
+ },
+ "different_papers_returned": 219,
+ "log": [
+  {
+   "time_utc": "2026-12-16T15:57:32.966Z",
+   "tool": "list_sources",
+   "input": {},
+   "error": false,
+   "papers_returned": []
+  },
+  {
+   "time_utc": "2026-12-16T15:57:34.068Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "detecting atomic defects directly from sparsely sampled scanning transmission electron microscopy images without reconstructing the image",
+    "limit": 20,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "1805.04957",
+     "title": "Compressed Sensing of Scanning Transmission Electron Microscopy (STEM) on Non-Rectangular Scans",
+     "url": "https://arxiv.org/abs/1805.04957"
+    },
+    {
+     "id": "30588912",
+     "title": "Compressed Sensing of Scanning Transmission Electron Microscopy (STEM) With Nonrectangular Scans.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30588912/"
+    },
+    {
+     "id": "1611.08280",
+     "title": "Two-Level Structural Sparsity Regularization for Identifying Lattices and Defects in Noisy Images",
+     "url": "https://arxiv.org/abs/1611.08280"
+    },
+    {
+     "id": "40213610",
+     "title": "A Multiscale Deep-Learning Model for Atom Identification from Low-Signal-to-Noise-Ratio Transmission Electron Microscopy Images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40213610/"
+    },
+    {
+     "id": "2207.10984",
+     "title": "SIM-STEM Lab: Incorporating Compressed Sensing Theory for Fast STEM Simulation",
+     "url": "https://arxiv.org/abs/2207.10984"
+    },
+    {
+     "id": "2112.11955",
+     "title": "Compressive Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2112.11955"
+    },
+    {
+     "id": "42030592",
+     "title": "Unsupervised denoising of STEM images for enhanced atomic quantification.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42030592/"
+    },
+    {
+     "id": "2309.14055",
+     "title": "Simultaneous High-Speed and Low-Dose 4-D STEM Using Compressive Sensing Techniques",
+     "url": "https://arxiv.org/abs/2309.14055"
+    },
+    {
+     "id": "2511.05864",
+     "title": "Compressive multi-beam scanning transmission electron microscopy",
+     "url": "https://arxiv.org/abs/2511.05864"
+    },
+    {
+     "id": "1801.05860",
+     "title": "Deep Learning of Atomically Resolved Scanning Transmission Electron Microscopy Images: Chemical Identification and Tracking Local Transformations",
+     "url": "https://arxiv.org/abs/1801.05860"
+    },
+    {
+     "id": "36183423",
+     "title": "SIM-STEM Lab: Incorporating Compressed Sensing Theory for Fast STEM Simulation.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36183423/"
+    },
+    {
+     "id": "29215876",
+     "title": "Deep Learning of Atomically Resolved Scanning Transmission Electron Microscopy Images: Chemical Identification and Tracking Local Transformations.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29215876/"
+    },
+    {
+     "id": "2012.09093",
+     "title": "TEMImageNet Training Library and AtomSegNet Deep-Learning Models for High-Precision Atom Segmentation, Localization, Denoising, and Super-Resolution Processing of Atomic-Resolution Images",
+     "url": "https://arxiv.org/abs/2012.09093"
+    },
+    {
+     "id": "36788257",
+     "title": "A small-dataset-trained deep learning framework for identifying atoms on transmission electron microscopy images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36788257/"
+    },
+    {
+     "id": "41864033",
+     "title": "Compressive multi-beam scanning transmission electron microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41864033/"
+    },
+    {
+     "id": "33686158",
+     "title": "TEMImageNet training library and AtomSegNet deep-learning models for high-precision atom segmentation, localization, denoising, and deblurring of atomic-resolution images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33686158/"
+    },
+    {
+     "id": "2002.01225",
+     "title": "Fast reconstruction of atomic-scale STEM-EELS images from sparse sampling",
+     "url": "https://arxiv.org/abs/2002.01225"
+    },
+    {
+     "id": "1910.10467",
+     "title": "Deep Learning Supersampled Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/1910.10467"
+    },
+    {
+     "id": "1905.13667",
+     "title": "Partial Scanning Transmission Electron Microscopy with Deep Learning",
+     "url": "https://arxiv.org/abs/1905.13667"
+    },
+    {
+     "id": "33971479",
+     "title": "Learning-based defect recognition for quasi-periodic HRSTEM images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33971479/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:35.119Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "neural network detects defects from incomplete or partial electron microscope scans with missing pixels",
+    "limit": 20,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "32433582",
+     "title": "Partial Scanning Transmission Electron Microscopy with Deep Learning.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32433582/"
+    },
+    {
+     "id": "1905.13667",
+     "title": "Partial Scanning Transmission Electron Microscopy with Deep Learning",
+     "url": "https://arxiv.org/abs/1905.13667"
+    },
+    {
+     "id": "31484940",
+     "title": "Deep Learning for Semantic Segmentation of Defects in Advanced STEM Images of Steels.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31484940/"
+    },
+    {
+     "id": "2007.01309",
+     "title": "Learning-based Defect Recognition for Quasi-Periodic Microscope Images",
+     "url": "https://arxiv.org/abs/2007.01309"
+    },
+    {
+     "id": "41129660",
+     "title": "Efficient and Robust SEM Image Denoising for Wafer Defect Inspection.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41129660/"
+    },
+    {
+     "id": "36738154",
+     "title": "Super-resolution method for SEM images based on pixelwise weighted loss function.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36738154/"
+    },
+    {
+     "id": "2108.08883",
+     "title": "Multi defect detection and analysis of electron microscopy images with deep learning",
+     "url": "https://arxiv.org/abs/2108.08883"
+    },
+    {
+     "id": "2303.17025",
+     "title": "Deep convolutional neural networks to restore single-shot electron microscopy images",
+     "url": "https://arxiv.org/abs/2303.17025"
+    },
+    {
+     "id": "31427691",
+     "title": "Resolution enhancement in scanning electron microscopy using deep learning.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31427691/"
+    },
+    {
+     "id": "1901.11094",
+     "title": "Resolution enhancement in scanning electron microscopy using deep learning",
+     "url": "https://arxiv.org/abs/1901.11094"
+    },
+    {
+     "id": "33971479",
+     "title": "Learning-based defect recognition for quasi-periodic HRSTEM images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33971479/"
+    },
+    {
+     "id": "39106329",
+     "title": "Single-Image-Based Deep Learning for Precise Atomic Defect Identification.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39106329/"
+    },
+    {
+     "id": "42378064",
+     "title": "Topology-Preserving Elastic Deformation Augmentation Enables Robust Defect Detection in Data-Scarce Industrial Imagery.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42378064/"
+    },
+    {
+     "id": "34471443",
+     "title": "A Hybrid Crack Detection Approach for Scanning Electron Microscope Image Using Deep Learning Method.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34471443/"
+    },
+    {
+     "id": "2308.08376",
+     "title": "Automated Semiconductor Defect Inspection in Scanning Electron Microscope Images: a Systematic Review",
+     "url": "https://arxiv.org/abs/2308.08376"
+    },
+    {
+     "id": "2305.04977",
+     "title": "DeepFocus: Fast focus and astigmatism correction for electron microscopy",
+     "url": "https://arxiv.org/abs/2305.04977"
+    },
+    {
+     "id": "35275181",
+     "title": "Applications of deep learning in electron microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35275181/"
+    },
+    {
+     "id": "40814355",
+     "title": "Accelerating domain-aware electron microscopy analysis using deep learning models with synthetic data and image-wide confidence scoring.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40814355/"
+    },
+    {
+     "id": "42981854",
+     "title": "Scanning electron microscopy noise classification using deep learning.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42981854/"
+    },
+    {
+     "id": "1910.10467",
+     "title": "Deep Learning Supersampled Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/1910.10467"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:36.217Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "adaptive scanning in electron microscopy where a detector's output decides which pixels to measure next",
+    "limit": 20,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "27150131",
+     "title": "Feature Adaptive Sampling for Scanning Electron Microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27150131/"
+    },
+    {
+     "id": "2004.02786",
+     "title": "Adaptive Partial Scanning Transmission Electron Microscopy with Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2004.02786"
+    },
+    {
+     "id": "37253763",
+     "title": "Deep reinforcement learning for data-driven adaptive scanning in ptychography.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37253763/"
+    },
+    {
+     "id": "2101.02746",
+     "title": "Learning Guided Electron Microscopy with Active Acquisition",
+     "url": "https://arxiv.org/abs/2101.02746"
+    },
+    {
+     "id": "1805.04957",
+     "title": "Compressed Sensing of Scanning Transmission Electron Microscopy (STEM) on Non-Rectangular Scans",
+     "url": "https://arxiv.org/abs/1805.04957"
+    },
+    {
+     "id": "29550673",
+     "title": "High speed/low dose analytical electron microscopy with dynamic sampling.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29550673/"
+    },
+    {
+     "id": "30588912",
+     "title": "Compressed Sensing of Scanning Transmission Electron Microscopy (STEM) With Nonrectangular Scans.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30588912/"
+    },
+    {
+     "id": "2112.11955",
+     "title": "Compressive Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2112.11955"
+    },
+    {
+     "id": "23813342",
+     "title": "A dynamic scanning method based on signal-statistics for scanning electron microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23813342/"
+    },
+    {
+     "id": "1801.04085",
+     "title": "How should a fixed budget of dwell time be spent in scanning electron microscopy to optimize image quality?",
+     "url": "https://arxiv.org/abs/1801.04085"
+    },
+    {
+     "id": "29715521",
+     "title": "How should a fixed budget of dwell time be spent in scanning electron microscopy to optimize image quality?",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29715521/"
+    },
+    {
+     "id": "1703.04653",
+     "title": "A Framework for Dynamic Image Sampling Based on Supervised Learning (SLADS)",
+     "url": "https://arxiv.org/abs/1703.04653"
+    },
+    {
+     "id": "32485392",
+     "title": "Evaluation of different rectangular scan strategies for STEM imaging.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32485392/"
+    },
+    {
+     "id": "2002.09370",
+     "title": "Evaluation of different rectangular scan strategies for STEM imaging",
+     "url": "https://arxiv.org/abs/2002.09370"
+    },
+    {
+     "id": "2203.15413",
+     "title": "Deep Reinforcement Learning for Data-Driven Adaptive Scanning in Ptychography",
+     "url": "https://arxiv.org/abs/2203.15413"
+    },
+    {
+     "id": "41352092",
+     "title": "Development of a 100 MHz scan controller for the electron microscope.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41352092/"
+    },
+    {
+     "id": "42912489",
+     "title": "Autonomous Acquisition in Scanning Transmission Electron Microscopy for Dynamic Sampling of Material Heterogeneities.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42912489/"
+    },
+    {
+     "id": "2309.14055",
+     "title": "Simultaneous High-Speed and Low-Dose 4-D STEM Using Compressive Sensing Techniques",
+     "url": "https://arxiv.org/abs/2309.14055"
+    },
+    {
+     "id": "26832842",
+     "title": "Rapid aberration measurement with pixelated detectors.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26832842/"
+    },
+    {
+     "id": "39088619",
+     "title": "Event-responsive scanning transmission electron microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39088619/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:37.273Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "automated experiment in STEM with deep learning guiding the electron beam to atomic defects",
+    "limit": 20,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2207.12882",
+     "title": "Probing electron beam induced transformations on a single defect level via automated scanning transmission electron microscopy",
+     "url": "https://arxiv.org/abs/2207.12882"
+    },
+    {
+     "id": "36206357",
+     "title": "Probing Electron Beam Induced Transformations on a Single-Defect Level via Automated Scanning Transmission Electron Microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36206357/"
+    },
+    {
+     "id": "2107.13618",
+     "title": "Towards Automating Structural Discovery in Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2107.13618"
+    },
+    {
+     "id": "35476426",
+     "title": "Automated Experiment in 4D-STEM: Exploring Emergent Physics and Structural Behaviors.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35476426/"
+    },
+    {
+     "id": "2112.04479",
+     "title": "Automated experiment in 4D-STEM: exploring emergent physics and structural behaviors",
+     "url": "https://arxiv.org/abs/2112.04479"
+    },
+    {
+     "id": "2208.02865",
+     "title": "Towards Augmented Microscopy with Reinforcement Learning-Enhanced Workflows",
+     "url": "https://arxiv.org/abs/2208.02865"
+    },
+    {
+     "id": "2109.14772",
+     "title": "An Automated Scanning Transmission Electron Microscope Guided by Sparse Data Analytics",
+     "url": "https://arxiv.org/abs/2109.14772"
+    },
+    {
+     "id": "2304.02048",
+     "title": "Deep Learning for Automated Experimentation in Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2304.02048"
+    },
+    {
+     "id": "2507.01194",
+     "title": "Autonomous Fabrication of Tailored Defect Structures in 2D Materials using Machine Learning-enabled Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2507.01194"
+    },
+    {
+     "id": "2611.23698",
+     "title": "Fast closed-loop STEM navigation using vision-language models with typed decisions",
+     "url": "https://arxiv.org/abs/2611.23698"
+    },
+    {
+     "id": "1801.05860",
+     "title": "Deep Learning of Atomically Resolved Scanning Transmission Electron Microscopy Images: Chemical Identification and Tracking Local Transformations",
+     "url": "https://arxiv.org/abs/1801.05860"
+    },
+    {
+     "id": "2310.13187",
+     "title": "Dynamic STEM-EELS for single atom and defect measurement during electron beam transformations",
+     "url": "https://arxiv.org/abs/2310.13187"
+    },
+    {
+     "id": "2606.09419",
+     "title": "Context-Aware Deep Learning for Defect Classification in Atomic-Resolution STEM",
+     "url": "https://arxiv.org/abs/2606.09419"
+    },
+    {
+     "id": "29215876",
+     "title": "Deep Learning of Atomically Resolved Scanning Transmission Electron Microscopy Images: Chemical Identification and Tracking Local Transformations.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29215876/"
+    },
+    {
+     "id": "43038571",
+     "title": "Unsupervised reward-driven image segmentation in automated scanning transmission electron microscopy experiments.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43038571/"
+    },
+    {
+     "id": "39018401",
+     "title": "Dynamic STEM-EELS for single-atom and defect measurement during electron beam transformations.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39018401/"
+    },
+    {
+     "id": "2409.12462",
+     "title": "Unsupervised Reward-Driven Image Segmentation in Automated Scanning Transmission Electron Microscopy Experiments",
+     "url": "https://arxiv.org/abs/2409.12462"
+    },
+    {
+     "id": "36062363",
+     "title": "Towards Augmented Microscopy with Reinforcement Learning-Enhanced Workflows.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36062363/"
+    },
+    {
+     "id": "42912489",
+     "title": "Autonomous Acquisition in Scanning Transmission Electron Microscopy for Dynamic Sampling of Material Heterogeneities.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42912489/"
+    },
+    {
+     "id": "2301.07743",
+     "title": "Leveraging generative adversarial networks to create realistic scanning transmission electron microscopy images",
+     "url": "https://arxiv.org/abs/2301.07743"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:38.434Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "task-driven compressed sensing comparing detection directly on undersampled data with reconstruct-then-detect in microscopy",
+    "limit": 20,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "1801.02388",
+     "title": "Various Compressed Sensing Set-Ups Evaluated Against Shannon Sampling Under Constraint of Constant Illumination",
+     "url": "https://arxiv.org/abs/1801.02388"
+    },
+    {
+     "id": "1201.0650",
+     "title": "Compressive Fluorescence Microscopy for Biological and Hyperspectral Imaging",
+     "url": "https://arxiv.org/abs/1201.0650"
+    },
+    {
+     "id": "1708.03307",
+     "title": "Cell Detection in Microscopy Images with Deep Convolutional Neural Network and Compressed Sensing",
+     "url": "https://arxiv.org/abs/1708.03307"
+    },
+    {
+     "id": "22689950",
+     "title": "Compressive fluorescence microscopy for biological and hyperspectral imaging.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22689950/"
+    },
+    {
+     "id": "2203.14945",
+     "title": "Differentiable Microscopy for Content and Task Aware Compressive Fluorescence Imaging",
+     "url": "https://arxiv.org/abs/2203.14945"
+    },
+    {
+     "id": "2105.07961",
+     "title": "Joint Optimization of Hadamard Sensing and Reconstruction in Compressed Sensing Fluorescence Microscopy",
+     "url": "https://arxiv.org/abs/2105.07961"
+    },
+    {
+     "id": "1810.03075",
+     "title": "Training Convolutional Neural Networks and Compressed Sensing End-to-End for Microscopy Cell Detection",
+     "url": "https://arxiv.org/abs/1810.03075"
+    },
+    {
+     "id": "30908206",
+     "title": "Training Convolutional Neural Networks and Compressed Sensing End-to-End for Microscopy Cell Detection.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30908206/"
+    },
+    {
+     "id": "1307.4610",
+     "title": "Hyperspectral fluorescence microscopy based on Compressive Sampling",
+     "url": "https://arxiv.org/abs/1307.4610"
+    },
+    {
+     "id": "28059389",
+     "title": "Compressed sensing laser scanning microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28059389/"
+    },
+    {
+     "id": "2307.09841",
+     "title": "Compressive Image Scanning Microscope",
+     "url": "https://arxiv.org/abs/2307.09841"
+    },
+    {
+     "id": "1909.12342",
+     "title": "Compressed Sensing Microscopy with Scanning Line Probes",
+     "url": "https://arxiv.org/abs/1909.12342"
+    },
+    {
+     "id": "33018355",
+     "title": "Compressed Sensing Structured Illumination Microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33018355/"
+    },
+    {
+     "id": "2112.11955",
+     "title": "Compressive Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2112.11955"
+    },
+    {
+     "id": "28411510",
+     "title": "Compressed sensing for STEM tomography.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28411510/"
+    },
+    {
+     "id": "37858990",
+     "title": "Efficient compressed sensing reconstruction for 3D fluorescence microscopy using OptoMechanical Modulation Tomography (OMMT) with a 1+2D regularization.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37858990/"
+    },
+    {
+     "id": "28788909",
+     "title": "Faster and less phototoxic 3D fluorescence microscopy using a versatile compressed sensing scheme.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28788909/"
+    },
+    {
+     "id": "21164803",
+     "title": "Experimental demonstration of an optical-sectioning compressive sensing microscope (CSM).",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21164803/"
+    },
+    {
+     "id": "2607.01654",
+     "title": "Plug-and-Play Volumetric Reconstruction for Compressive Sensing Light-Sheet Microscopy",
+     "url": "https://arxiv.org/abs/2607.01654"
+    },
+    {
+     "id": "23038282",
+     "title": "Compressive fluorescence microscopy using saliency-guided sparse reconstruction ensemble fusion.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23038282/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:39.543Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "sparse sampling and inpainting for low dose STEM imaging effect on downstream analysis accuracy",
+    "limit": 20,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "34915288",
+     "title": "Sub-Sampled Imaging for STEM: Maximising Image Speed, Resolution and Precision Through Reconstruction Parameter Refinement.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34915288/"
+    },
+    {
+     "id": "2002.01225",
+     "title": "Fast reconstruction of atomic-scale STEM-EELS images from sparse sampling",
+     "url": "https://arxiv.org/abs/2002.01225"
+    },
+    {
+     "id": "2207.10984",
+     "title": "SIM-STEM Lab: Incorporating Compressed Sensing Theory for Fast STEM Simulation",
+     "url": "https://arxiv.org/abs/2207.10984"
+    },
+    {
+     "id": "36183423",
+     "title": "SIM-STEM Lab: Incorporating Compressed Sensing Theory for Fast STEM Simulation.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36183423/"
+    },
+    {
+     "id": "32516700",
+     "title": "Fast reconstruction of atomic-scale STEM-EELS images from sparse sampling.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32516700/"
+    },
+    {
+     "id": "31331890",
+     "title": "Inpainting vs denoising for dose reduction in scanning-beam microscopies.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31331890/"
+    },
+    {
+     "id": "24151325",
+     "title": "The potential for Bayesian compressive sensing to significantly reduce electron dose in high-resolution STEM images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24151325/"
+    },
+    {
+     "id": "2112.11955",
+     "title": "Compressive Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2112.11955"
+    },
+    {
+     "id": "1805.04957",
+     "title": "Compressed Sensing of Scanning Transmission Electron Microscopy (STEM) on Non-Rectangular Scans",
+     "url": "https://arxiv.org/abs/1805.04957"
+    },
+    {
+     "id": "2309.14055",
+     "title": "Simultaneous High-Speed and Low-Dose 4-D STEM Using Compressive Sensing Techniques",
+     "url": "https://arxiv.org/abs/2309.14055"
+    },
+    {
+     "id": "2309.09617",
+     "title": "The Potential of Subsampling and Inpainting for Fast Low-Dose Cryo FIB-SEM Imaging and Tomography",
+     "url": "https://arxiv.org/abs/2309.09617"
+    },
+    {
+     "id": "31315199",
+     "title": "Tomographic Collection of Block-Based Sparse STEM Images: Practical Implementation and Impact on the Quality of the 3D Reconstructed Volume.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31315199/"
+    },
+    {
+     "id": "33063813",
+     "title": "Minimising damage in high resolution scanning transmission electron microscope images of nanoscale structures and processes.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33063813/"
+    },
+    {
+     "id": "1802.10066",
+     "title": "Reconstruction of partially sampled multi-band images - Application to STEM-EELS imaging",
+     "url": "https://arxiv.org/abs/1802.10066"
+    },
+    {
+     "id": "38321738",
+     "title": "The Potential of Subsampling and Inpainting for Fast Low-Dose Cryo FIB-SEM Imaging.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38321738/"
+    },
+    {
+     "id": "2511.05864",
+     "title": "Compressive multi-beam scanning transmission electron microscopy",
+     "url": "https://arxiv.org/abs/2511.05864"
+    },
+    {
+     "id": "2307.06138",
+     "title": "In silico Ptychography of Lithium-ion Cathode Materials from Subsampled 4-D STEM Data",
+     "url": "https://arxiv.org/abs/2307.06138"
+    },
+    {
+     "id": "28411510",
+     "title": "Compressed sensing for STEM tomography.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28411510/"
+    },
+    {
+     "id": "28797951",
+     "title": "Subsampling and inpainting approaches for electron tomography.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28797951/"
+    },
+    {
+     "id": "30588912",
+     "title": "Compressed Sensing of Scanning Transmission Electron Microscopy (STEM) With Nonrectangular Scans.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30588912/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:40.647Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "robustness of deep learning atomic defect detection to changes in imaging conditions, brightness or recording session in STEM",
+    "limit": 20,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2606.09419",
+     "title": "Context-Aware Deep Learning for Defect Classification in Atomic-Resolution STEM",
+     "url": "https://arxiv.org/abs/2606.09419"
+    },
+    {
+     "id": "42030592",
+     "title": "Unsupervised denoising of STEM images for enhanced atomic quantification.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42030592/"
+    },
+    {
+     "id": "2207.10173",
+     "title": "Benchmark tests of atom segmentation deep learning models with a consistent dataset",
+     "url": "https://arxiv.org/abs/2207.10173"
+    },
+    {
+     "id": "2012.09093",
+     "title": "TEMImageNet Training Library and AtomSegNet Deep-Learning Models for High-Precision Atom Segmentation, Localization, Denoising, and Super-Resolution Processing of Atomic-Resolution Images",
+     "url": "https://arxiv.org/abs/2012.09093"
+    },
+    {
+     "id": "33971479",
+     "title": "Learning-based defect recognition for quasi-periodic HRSTEM images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33971479/"
+    },
+    {
+     "id": "37749717",
+     "title": "Benchmark Tests of Atom Segmentation Deep Learning Models with a Consistent Dataset.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37749717/"
+    },
+    {
+     "id": "2612.17515",
+     "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
+     "url": "https://arxiv.org/abs/2612.17515"
+    },
+    {
+     "id": "33686158",
+     "title": "TEMImageNet training library and AtomSegNet deep-learning models for high-precision atom segmentation, localization, denoising, and deblurring of atomic-resolution images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33686158/"
+    },
+    {
+     "id": "39106329",
+     "title": "Single-Image-Based Deep Learning for Precise Atomic Defect Identification.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39106329/"
+    },
+    {
+     "id": "2311.14936",
+     "title": "Single-image based deep learning for precise atomic defects identification",
+     "url": "https://arxiv.org/abs/2311.14936"
+    },
+    {
+     "id": "1802.03008",
+     "title": "A deep learning approach to identify local structures in atomic-resolution transmission electron microscopy images",
+     "url": "https://arxiv.org/abs/1802.03008"
+    },
+    {
+     "id": "31484940",
+     "title": "Deep Learning for Semantic Segmentation of Defects in Advanced STEM Images of Steels.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31484940/"
+    },
+    {
+     "id": "2206.04272",
+     "title": "STEM image analysis based on deep learning: identification of vacancy defects and polymorphs of ${MoS_2}$",
+     "url": "https://arxiv.org/abs/2206.04272"
+    },
+    {
+     "id": "29215876",
+     "title": "Deep Learning of Atomically Resolved Scanning Transmission Electron Microscopy Images: Chemical Identification and Tracking Local Transformations.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29215876/"
+    },
+    {
+     "id": "1801.05860",
+     "title": "Deep Learning of Atomically Resolved Scanning Transmission Electron Microscopy Images: Chemical Identification and Tracking Local Transformations",
+     "url": "https://arxiv.org/abs/1801.05860"
+    },
+    {
+     "id": "35674452",
+     "title": "STEM Image Analysis Based on Deep Learning: Identification of Vacancy Defects and Polymorphs of MoS2.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35674452/"
+    },
+    {
+     "id": "40213610",
+     "title": "A Multiscale Deep-Learning Model for Atom Identification from Low-Signal-to-Noise-Ratio Transmission Electron Microscopy Images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40213610/"
+    },
+    {
+     "id": "36651114",
+     "title": "Variational Convolutional Autoencoders for Anomaly Detection in Scanning Transmission Electron Microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36651114/"
+    },
+    {
+     "id": "2207.12882",
+     "title": "Probing electron beam induced transformations on a single defect level via automated scanning transmission electron microscopy",
+     "url": "https://arxiv.org/abs/2207.12882"
+    },
+    {
+     "id": "2301.07743",
+     "title": "Leveraging generative adversarial networks to create realistic scanning transmission electron microscopy images",
+     "url": "https://arxiv.org/abs/2301.07743"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:41.594Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "domain shift between electron microscopy datasets degrades defect segmentation, intensity normalization",
+    "limit": 20,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2110.08244",
+     "title": "Performance, Successes and Limitations of Deep Learning Semantic Segmentation of Multiple Defects in Transmission Electron Micrographs",
+     "url": "https://arxiv.org/abs/2110.08244"
+    },
+    {
+     "id": "39405188",
+     "title": "Enhancing Semantic Segmentation in High-Resolution TEM Images: A Comparative Study of Batch Normalization and Instance Normalization.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39405188/"
+    },
+    {
+     "id": "2507.16779",
+     "title": "Improving U-Net Confidence on TEM Image Data with L2-Regularization, Transfer Learning, and Deep Fine-Tuning",
+     "url": "https://arxiv.org/abs/2507.16779"
+    },
+    {
+     "id": "41747437",
+     "title": "Deep learning approaches for dislocation segmentation in TEM.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41747437/"
+    },
+    {
+     "id": "2004.02134",
+     "title": "Adversarial-Prediction Guided Multi-task Adaptation for Semantic Segmentation of Electron Microscopy Images",
+     "url": "https://arxiv.org/abs/2004.02134"
+    },
+    {
+     "id": "33952372",
+     "title": "Machine Learning Pipeline for Segmentation and Defect Identification from High-Resolution Transmission Electron Microscopy Data.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33952372/"
+    },
+    {
+     "id": "2001.05022",
+     "title": "Machine Learning Pipeline for Segmentation and Defect Identification from High Resolution Transmission Electron Microscopy Data",
+     "url": "https://arxiv.org/abs/2001.05022"
+    },
+    {
+     "id": "2606.02532",
+     "title": "Improving Combined Detection and Classification of TEM Defects via Mask-Conditioned Latent Diffusion Augmentation",
+     "url": "https://arxiv.org/abs/2606.02532"
+    },
+    {
+     "id": "31484940",
+     "title": "Deep Learning for Semantic Segmentation of Defects in Advanced STEM Images of Steels.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31484940/"
+    },
+    {
+     "id": "31603817",
+     "title": "Visual Correspondences for Unsupervised Domain Adaptation on Electron Microscopy Images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31603817/"
+    },
+    {
+     "id": "1810.09734",
+     "title": "Domain Adaptive Segmentation in Volume Electron Microscopy Imaging",
+     "url": "https://arxiv.org/abs/1810.09734"
+    },
+    {
+     "id": "2306.11853",
+     "title": "Generalization Across Experimental Parameters in Machine Learning Analysis of High Resolution Transmission Electron Microscopy Datasets",
+     "url": "https://arxiv.org/abs/2306.11853"
+    },
+    {
+     "id": "2107.13841",
+     "title": "Addressing materials' microstructure diversity using transfer learning",
+     "url": "https://arxiv.org/abs/2107.13841"
+    },
+    {
+     "id": "38076794",
+     "title": "Towards Generalizability and Robustness in Biological Object Detection in Electron Microscopy Images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38076794/"
+    },
+    {
+     "id": "2407.19544",
+     "title": "Deep Generative Models-Assisted Automated Labeling for Electron Microscopy Images Segmentation",
+     "url": "https://arxiv.org/abs/2407.19544"
+    },
+    {
+     "id": "40335501",
+     "title": "Quantifying dislocation-type defects in post irradiation examination via transfer learning.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40335501/"
+    },
+    {
+     "id": "2612.12645",
+     "title": "UniEM: A unified framework for scalable quantitative analysis of electron microscopy images",
+     "url": "https://arxiv.org/abs/2612.12645"
+    },
+    {
+     "id": "2309.03499",
+     "title": "Instance Segmentation of Dislocations in TEM Images",
+     "url": "https://arxiv.org/abs/2309.03499"
+    },
+    {
+     "id": "2209.13479",
+     "title": "Unsupervised Domain Adaptation with Histogram-gated Image Translation for Delayered IC Image Analysis",
+     "url": "https://arxiv.org/abs/2209.13479"
+    },
+    {
+     "id": "42378064",
+     "title": "Topology-Preserving Elastic Deformation Augmentation Enables Robust Defect Detection in Data-Scarce Industrial Imagery.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42378064/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:53.450Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2101.02746"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2101.02746",
+     "title": "Learning Guided Electron Microscopy with Active Acquisition",
+     "url": "https://arxiv.org/abs/2101.02746"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:53.872Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "27150131"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "27150131",
+     "title": "Feature Adaptive Sampling for Scanning Electron Microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27150131/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:54.292Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "42912489"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "42912489",
+     "title": "Autonomous Acquisition in Scanning Transmission Electron Microscopy for Dynamic Sampling of Material Heterogeneities.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42912489/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:54.662Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "29550673"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "29550673",
+     "title": "High speed/low dose analytical electron microscopy with dynamic sampling.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29550673/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:55.091Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2004.02786"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2004.02786",
+     "title": "Adaptive Partial Scanning Transmission Electron Microscopy with Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2004.02786"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:55.506Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "39405188"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "39405188",
+     "title": "Enhancing Semantic Segmentation in High-Resolution TEM Images: A Comparative Study of Batch Normalization and Instance Normalization.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39405188/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:55.928Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2306.11853"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2306.11853",
+     "title": "Generalization Across Experimental Parameters in Machine Learning Analysis of High Resolution Transmission Electron Microscopy Datasets",
+     "url": "https://arxiv.org/abs/2306.11853"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:56.350Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2611.23698"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2611.23698",
+     "title": "Fast closed-loop STEM navigation using vision-language models with typed decisions",
+     "url": "https://arxiv.org/abs/2611.23698"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:56.718Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2207.10173"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2207.10173",
+     "title": "Benchmark tests of atom segmentation deep learning models with a consistent dataset",
+     "url": "https://arxiv.org/abs/2207.10173"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:57.141Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "39088619"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "39088619",
+     "title": "Event-responsive scanning transmission electron microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39088619/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:57.826Z",
+   "tool": "get_citing_papers",
+   "input": {
+    "paper_id": "2101.02746",
+    "max_authors": 2,
+    "limit": 30
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "https://openalex.org/W4396854066",
+     "title": "A comprehensive survey on deep active learning in medical image analysis",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4403706588",
+     "title": "Adaptive Compressed Sensing with Diffusion-Based Posterior Sampling",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W7117474182",
+     "title": "SmartEM: machine-learning guided electron microscopy",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4390244837",
+     "title": "Morphomics via Next-generation Electron Microscopy",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4413139535",
+     "title": "Analysis of smart imaging runtime.",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W7135218932",
+     "title": "Contextual High-throughput 3D Volume Electron Microscopy Data Acquisition Using Artificial Intelligence",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4410452027",
+     "title": "Contextual High-Throughput 3D Volume Electron Microscopy Data Acquisition Using Artificial Intelligence",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4413426282",
+     "title": "Contextual High-Throughput 3D Volume Electron Microscopy Data Acquisition Using Artificial Intelligence",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W7117554706",
+     "title": "AI-guided electron microscopy accelerates brain mapping.",
+     "url": null
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:58.718Z",
+   "tool": "find_similar_papers",
+   "input": {
+    "paper_id": "2606.29592",
+    "limit": 15,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2208.02865",
+     "title": "Towards Augmented Microscopy with Reinforcement Learning-Enhanced Workflows",
+     "url": "https://arxiv.org/abs/2208.02865"
+    },
+    {
+     "id": "2611.11609",
+     "title": "Building heterogeneous multistep workflows in automated microscopy: reward design and knowledge transfer for autonomous structure property discovery",
+     "url": "https://arxiv.org/abs/2611.11609"
+    },
+    {
+     "id": "36062363",
+     "title": "Towards Augmented Microscopy with Reinforcement Learning-Enhanced Workflows.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36062363/"
+    },
+    {
+     "id": "2004.02786",
+     "title": "Adaptive Partial Scanning Transmission Electron Microscopy with Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2004.02786"
+    },
+    {
+     "id": "42647658",
+     "title": "Towards Self-Optimizing Electron Microscope: Robust Tuning of Aberration Coefficients via Physics-Aware Multi-Objective Bayesian Optimization.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42647658/"
+    },
+    {
+     "id": "2611.40639",
+     "title": "UniSTEM: A Unified Multimodal Model for Electron-Microscopy Understanding and Generation",
+     "url": "https://arxiv.org/abs/2611.40639"
+    },
+    {
+     "id": "2601.18972",
+     "title": "Towards Self-Optimizing Electron Microscope: Robust Tuning of Aberration Coefficients via Physics-Aware Multi-Objective Bayesian Optimization",
+     "url": "https://arxiv.org/abs/2601.18972"
+    },
+    {
+     "id": "2409.12462",
+     "title": "Unsupervised Reward-Driven Image Segmentation in Automated Scanning Transmission Electron Microscopy Experiments",
+     "url": "https://arxiv.org/abs/2409.12462"
+    },
+    {
+     "id": "2611.23698",
+     "title": "Fast closed-loop STEM navigation using vision-language models with typed decisions",
+     "url": "https://arxiv.org/abs/2611.23698"
+    },
+    {
+     "id": "2210.06526",
+     "title": "Microscopy is All You Need",
+     "url": "https://arxiv.org/abs/2210.06526"
+    },
+    {
+     "id": "43038571",
+     "title": "Unsupervised reward-driven image segmentation in automated scanning transmission electron microscopy experiments.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43038571/"
+    },
+    {
+     "id": "2109.14772",
+     "title": "An Automated Scanning Transmission Electron Microscope Guided by Sparse Data Analytics",
+     "url": "https://arxiv.org/abs/2109.14772"
+    },
+    {
+     "id": "2604.24909",
+     "title": "Contrastive Image-Metadata Pre-Training for Materials Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2604.24909"
+    },
+    {
+     "id": "2304.02048",
+     "title": "Deep Learning for Automated Experimentation in Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2304.02048"
+    },
+    {
+     "id": "37253763",
+     "title": "Deep reinforcement learning for data-driven adaptive scanning in ptychography.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37253763/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:57:59.772Z",
+   "tool": "search_by_title",
+   "input": {
+    "query": "defect detection graphene incomplete STEM learned sampling pattern",
+    "include_abstract": true,
+    "max_authors": 2,
+    "limit": 8
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "30588912",
+     "title": "Compressed Sensing of Scanning Transmission Electron Microscopy (STEM) With Nonrectangular Scans.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30588912/"
+    },
+    {
+     "id": "1805.04957",
+     "title": "Compressed Sensing of Scanning Transmission Electron Microscopy (STEM) on Non-Rectangular Scans",
+     "url": "https://arxiv.org/abs/1805.04957"
+    },
+    {
+     "id": "33971479",
+     "title": "Learning-based defect recognition for quasi-periodic HRSTEM images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33971479/"
+    },
+    {
+     "id": "34353384",
+     "title": "Deep Learning Segmentation of Complex Features in Atomic-Resolution Phase-Contrast Transmission Electron Microscopy Images.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34353384/"
+    },
+    {
+     "id": "1905.13667",
+     "title": "Partial Scanning Transmission Electron Microscopy with Deep Learning",
+     "url": "https://arxiv.org/abs/1905.13667"
+    },
+    {
+     "id": "2012.05322",
+     "title": "Deep Learning Segmentation of Complex Features in Atomic-Resolution Phase Contrast Transmission Electron Microscopy Images",
+     "url": "https://arxiv.org/abs/2012.05322"
+    },
+    {
+     "id": "2511.05864",
+     "title": "Compressive multi-beam scanning transmission electron microscopy",
+     "url": "https://arxiv.org/abs/2511.05864"
+    },
+    {
+     "id": "39106329",
+     "title": "Single-Image-Based Deep Learning for Precise Atomic Defect Identification.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39106329/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:01.354Z",
+   "tool": "search_by_abstract_batch",
+   "input": {
+    "queries": [
+     "sparse scanning transmission electron microscopy defect detection without reconstruction",
+     "subsampled STEM vacancy detection",
+     "reconstruction-free electron microscopy",
+     "adaptive sampling electron microscopy defects detection",
+     "sparse STEM adaptive random sampling defects",
+     "undersampled microscopy segmentation directly without reconstruction"
+    ],
+    "limit": 25,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "40836047",
+     "title": "Fabrication and comprehensive experimental evaluation of surfactant-activated PEDOT:PSS/SnO2 thin films deposited via spin coating for advanced sensing applications.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40836047/"
+    },
+    {
+     "id": "30322159",
+     "title": "On the Structure of Ultrathin FeO Films on Ag(111).",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30322159/"
+    },
+    {
+     "id": "2606.24817v4",
+     "title": "High-Fidelity Synthetic Transmission Electron Microscopy Image Generation Using Diffusion Probabilistic Models for Data-Limited Semiconductor Metrology",
+     "url": "https://arxiv.org/abs/2606.24817"
+    },
+    {
+     "id": "1606.08830v1",
+     "title": "Single Spin Magnetic Resonance",
+     "url": "https://arxiv.org/abs/1606.08830"
+    },
+    {
+     "id": "27378060",
+     "title": "Single spin magnetic resonance.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27378060/"
+    },
+    {
+     "id": "28117307",
+     "title": "Subsurface imaging of two-dimensional materials at the nanoscale.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28117307/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:16.464Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "10.1101/2023.10.05.561103v4",
+    "max_authors": 3
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "10.1101/2023.10.05.561103",
+     "title": "SmartEM: machine-learning guided electron microscopy",
+     "url": "https://doi.org/10.1101/2023.10.05.561103"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:16.834Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2107.13618"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2107.13618",
+     "title": "Towards Automating Structural Discovery in Scanning Transmission Electron Microscopy",
+     "url": "https://arxiv.org/abs/2107.13618"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:17.258Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2407.08256"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2407.08256",
+     "title": "Adaptive Compressed Sensing with Diffusion-Based Posterior Sampling",
+     "url": "https://arxiv.org/abs/2407.08256"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:17.683Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2301.07743"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2301.07743",
+     "title": "Leveraging generative adversarial networks to create realistic scanning transmission electron microscopy images",
+     "url": "https://arxiv.org/abs/2301.07743"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:18.631Z",
+   "tool": "find_similar_papers",
+   "input": {
+    "paper_id": "10.1101/2023.10.05.561103v4",
+    "limit": 12,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "38915594",
+     "title": "SmartEM: machine-learning guided electron microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38915594/"
+    },
+    {
+     "id": "41461905",
+     "title": "SmartEM: machine learning-guided electron microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41461905/"
+    },
+    {
+     "id": "32252851",
+     "title": "Sparse Scanning Electron Microscopy Data Acquisition and Deep Neural Networks for Automated Segmentation in Connectomics.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32252851/"
+    },
+    {
+     "id": "40810955",
+     "title": "Analysis of smart imaging runtime.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40810955/"
+    },
+    {
+     "id": "2610.33580",
+     "title": "ZoomSEM: accelerating large-scale brain connectomics with intelligent SEM super-resolution",
+     "url": "https://arxiv.org/abs/2610.33580"
+    },
+    {
+     "id": "43058206",
+     "title": "Scalable electron tomography for connectomics.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43058206/"
+    },
+    {
+     "id": "10.1101/2025.05.15.654255",
+     "title": "Contextual High-throughput 3D Volume Electron Microscopy Data Acquisition Using Artificial Intelligence",
+     "url": "https://doi.org/10.1101/2025.05.15.654255"
+    },
+    {
+     "id": "10.1101/852863",
+     "title": "Enabling FIB-SEM Systems for Large Volume Connectomics and Cell Biology",
+     "url": "https://doi.org/10.1101/852863"
+    },
+    {
+     "id": "2101.02746",
+     "title": "Learning Guided Electron Microscopy with Active Acquisition",
+     "url": "https://arxiv.org/abs/2101.02746"
+    },
+    {
+     "id": "41824798",
+     "title": "Contextual High-Throughput 3D Volume Electron Microscopy Data Acquisition Using Artificial Intelligence.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41824798/"
+    },
+    {
+     "id": "38895398",
+     "title": "Scalable electron tomography for connectomics.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38895398/"
+    },
+    {
+     "id": "10.1101/2024.06.05.597487",
+     "title": "Scalable electron tomography for connectomics",
+     "url": "https://doi.org/10.1101/2024.06.05.597487"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:19.890Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "segmentation or detection directly from undersampled measurements compared with reconstructing the image first, with learned or adaptive sampling for the downstream task",
+    "limit": 15,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2508.18975",
+     "title": "Understanding Benefits and Pitfalls of Current Methods for the Segmentation of Undersampled MRI Data",
+     "url": "https://arxiv.org/abs/2508.18975"
+    },
+    {
+     "id": "2108.04914",
+     "title": "Optimal MRI Undersampling Patterns for Ultimate Benefit of Medical Vision Tasks",
+     "url": "https://arxiv.org/abs/2108.04914"
+    },
+    {
+     "id": "41984607",
+     "title": "Understanding Benefits and Pitfalls of Current Methods for the Segmentation of Undersampled MRI Data.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41984607/"
+    },
+    {
+     "id": "25333107",
+     "title": "Application-driven MRI: joint reconstruction and segmentation from undersampled MRI data.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25333107/"
+    },
+    {
+     "id": "37423471",
+     "title": "Optimal MRI undersampling patterns for ultimate benefit of medical vision tasks.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37423471/"
+    },
+    {
+     "id": "2105.06460",
+     "title": "End-to-End Sequential Sampling and Reconstruction for MRI",
+     "url": "https://arxiv.org/abs/2105.06460"
+    },
+    {
+     "id": "38527376",
+     "title": "Joint reconstruction and segmentation in undersampled 3D knee MRI combining shape knowledge and deep learning.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38527376/"
+    },
+    {
+     "id": "2312.08507",
+     "title": "Patient-Adaptive and Learned MRI Data Undersampling Using Neighborhood Clustering",
+     "url": "https://arxiv.org/abs/2312.08507"
+    },
+    {
+     "id": "2111.09212",
+     "title": "Single-pass Object-adaptive Data Undersampling and Reconstruction for MRI",
+     "url": "https://arxiv.org/abs/2111.09212"
+    },
+    {
+     "id": "2304.12507",
+     "title": "Learning Task-Specific Strategies for Accelerated MRI",
+     "url": "https://arxiv.org/abs/2304.12507"
+    },
+    {
+     "id": "2406.16754",
+     "title": "The MRI Scanner as a Diagnostic: Image-less Active Sampling",
+     "url": "https://arxiv.org/abs/2406.16754"
+    },
+    {
+     "id": "2004.10536",
+     "title": "Learning Sampling and Model-Based Signal Recovery for Compressed Sensing MRI",
+     "url": "https://arxiv.org/abs/2004.10536"
+    },
+    {
+     "id": "39172121",
+     "title": "Transformer- and joint learning-based dual-domain networks for undersampled MRI segmentation.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39172121/"
+    },
+    {
+     "id": "40535420",
+     "title": "Learning Task-Specific Strategies for Accelerated MRI.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40535420/"
+    },
+    {
+     "id": "2407.08256",
+     "title": "Adaptive Compressed Sensing with Diffusion-Based Posterior Sampling",
+     "url": "https://arxiv.org/abs/2407.08256"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:21.306Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "vacancies or dopants in 2D transition metal dichalcogenides found from sparse or low-dose scans with adaptive rescanning of candidate sites",
+    "limit": 15,
+    "include_abstract": false,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "33992503",
+     "title": "Atom-by-atom chemical identification from scanning transmission electron microscopy images in presence of noise and residual aberrations.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33992503/"
+    },
+    {
+     "id": "2310.09246",
+     "title": "Atomic scale imaging of the negative charge induced by a single vanadium dopant atom in monolayer WSe$_2$ using 4D-STEM",
+     "url": "https://arxiv.org/abs/2310.09246"
+    },
+    {
+     "id": "2001.08233",
+     "title": "Deep Learning Enabled Strain Mapping of Single-Atom Defects in 2D Transition Metal Dichalcogenides with Sub-picometer Precision",
+     "url": "https://arxiv.org/abs/2001.08233"
+    },
+    {
+     "id": "34081415",
+     "title": "Deep Learning-Assisted Quantification of Atomic Dopants and Defects in 2D Materials.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34081415/"
+    },
+    {
+     "id": "35722923",
+     "title": "Quantification of Ion-Implanted Single-Atom Dopants in Monolayer MoS2 via HAADF STEM Using the TEMUL Toolkit.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35722923/"
+    },
+    {
+     "id": "39145421",
+     "title": "Imaging Negative Charge around Single Vanadium Dopant Atoms in Monolayer Tungsten Diselenide Using 4D Scanning Transmission Electron Microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39145421/"
+    },
+    {
+     "id": "42397788",
+     "title": "Gradient-Based Experimental Design for Defect Detection in MoS2 Including Emission Potentials for Thermal Diffuse Scattering.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42397788/"
+    },
+    {
+     "id": "1805.04957",
+     "title": "Compressed Sensing of Scanning Transmission Electron Microscopy (STEM) on Non-Rectangular Scans",
+     "url": "https://arxiv.org/abs/1805.04957"
+    },
+    {
+     "id": "2502.11912",
+     "title": "Uncovering the atomic structure of substitutional platinum dopants in MoS$_2$ with single-sideband ptychography",
+     "url": "https://arxiv.org/abs/2502.11912"
+    },
+    {
+     "id": "32243178",
+     "title": "Deep Learning Enabled Strain Mapping of Single-Atom Defects in Two-Dimensional Transition Metal Dichalcogenides with Sub-Picometer Precision.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32243178/"
+    },
+    {
+     "id": "2610.11053",
+     "title": "Three-dimensional dopant distribution from a single, out-of-focus spectroscopic image",
+     "url": "https://arxiv.org/abs/2610.11053"
+    },
+    {
+     "id": "2611.15037",
+     "title": "Dopant depth determination from momentum-resolved core-loss 4D-STEM data",
+     "url": "https://arxiv.org/abs/2611.15037"
+    },
+    {
+     "id": "41711631",
+     "title": "A Bayesian approach to spectroscopic depth sectioning for locating dopant atoms.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41711631/"
+    },
+    {
+     "id": "2108.04625",
+     "title": "Picometer-precision few-tilt ptychotomography of 2D materials",
+     "url": "https://arxiv.org/abs/2108.04625"
+    },
+    {
+     "id": "37990857",
+     "title": "Full automation of point defect detection in transition metal dichalcogenides through a dual mode deep learning algorithm.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37990857/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:22.528Z",
+   "tool": "semantic_search_papers",
+   "input": {
+    "query": "sparse scan microscopy, neural network finds objects of interest and rescans only those regions, compared with random sampling at equal pixel budget",
+    "limit": 15,
+    "include_abstract": false,
+    "max_authors": 2,
+    "start_date": "2022"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "43118694",
+     "title": "Hierarchical sparse attention framework for computationally efficient classification of biological cells.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43118694/"
+    },
+    {
+     "id": "40798069",
+     "title": "Learned, uncertainty-driven adaptive acquisition for photon-efficient scanning microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40798069/"
+    },
+    {
+     "id": "2310.16102",
+     "title": "Learned, uncertainty-driven adaptive acquisition for photon-efficient scanning microscopy",
+     "url": "https://arxiv.org/abs/2310.16102"
+    },
+    {
+     "id": "2505.07661",
+     "title": "Hierarchical Sparse Attention Framework for Computationally Efficient Classification of Biological Cells",
+     "url": "https://arxiv.org/abs/2505.07661"
+    },
+    {
+     "id": "36181148",
+     "title": "Sparse phase retrieval using a physics-informed neural network for Fourier ptychographic microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36181148/"
+    },
+    {
+     "id": "2507.18740",
+     "title": "Learned Single-Pixel Fluorescence Microscopy",
+     "url": "https://arxiv.org/abs/2507.18740"
+    },
+    {
+     "id": "2203.14945",
+     "title": "Differentiable Microscopy for Content and Task Aware Compressive Fluorescence Imaging",
+     "url": "https://arxiv.org/abs/2203.14945"
+    },
+    {
+     "id": "41546413",
+     "title": "Hundred-Nanosecond Equivalent Pixel Dwell Time for Deep-Tissue 3D Three-Photon Fluorescence Microscopy via Sparse X-Y-Z Reconstruction.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41546413/"
+    },
+    {
+     "id": "10.64898/2026.04.20.719672",
+     "title": "Structure-guided, physics-aware reconstruction expands scan-limited multiphoton imaging",
+     "url": "https://doi.org/10.64898/2026.04.20.719672"
+    },
+    {
+     "id": "2207.13460",
+     "title": "Adaptive sampling for scanning pixel cameras",
+     "url": "https://arxiv.org/abs/2207.13460"
+    },
+    {
+     "id": "35209329",
+     "title": "Increasing a microscope's effective field of view via overlapped imaging and machine learning.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35209329/"
+    },
+    {
+     "id": "40388622",
+     "title": "Near-zero photon bioimaging by fusing deep learning and ultralow-light microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40388622/"
+    },
+    {
+     "id": "2307.09841",
+     "title": "Compressive Image Scanning Microscope",
+     "url": "https://arxiv.org/abs/2307.09841"
+    },
+    {
+     "id": "36071043",
+     "title": "GANscan: continuous scanning microscopy using deep learning deblurring.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36071043/"
+    },
+    {
+     "id": "10.1101/2022.02.22.481502",
+     "title": "GANscan: continuous scanning microscopy using deep learning deblurring",
+     "url": "https://doi.org/10.1101/2022.02.22.481502"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:26.624Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "32252851"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "32252851",
+     "title": "Sparse Scanning Electron Microscopy Data Acquisition and Deep Neural Networks for Automated Segmentation in Connectomics.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32252851/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:27.052Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2508.18975"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2508.18975",
+     "title": "Understanding Benefits and Pitfalls of Current Methods for the Segmentation of Undersampled MRI Data",
+     "url": "https://arxiv.org/abs/2508.18975"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:27.483Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "2304.12507"
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "2304.12507",
+     "title": "Learning Task-Specific Strategies for Accelerated MRI",
+     "url": "https://arxiv.org/abs/2304.12507"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:28.015Z",
+   "tool": "get_paper_by_id",
+   "input": {
+    "paper_id": "41461905",
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "41461905",
+     "title": "SmartEM: machine learning-guided electron microscopy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41461905/"
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:58:28.676Z",
+   "tool": "get_citing_papers",
+   "input": {
+    "paper_id": "32252851",
+    "limit": 30,
+    "max_authors": 2
+   },
+   "error": false,
+   "papers_returned": [
+    {
+     "id": "https://openalex.org/W4296380948",
+     "title": "Microstructure segmentation with deep learning encoders pre-trained on a large microscopy dataset",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W3176623299",
+     "title": "Making the Most of your Electrons: Challenges and Opportunities in Characterizing Hybrid Interfaces with STEM.",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W3089964256",
+     "title": "Learning Guided Electron Microscopy with Active Acquisition",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4283384172",
+     "title": "Nanoscale defect evaluation framework combining real-time transmission electron microscopy and integrated machine learning-particle filter estimation.",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4413883378",
+     "title": "Deep learning for brain electron microscopy segmentation: Advances, challenges, and future directions in connectomics and ultrastructure analysis",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4206772309",
+     "title": "Performance enhancement of a scanning electron microscope using a deep convolutional neural network",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4413139535",
+     "title": "Analysis of smart imaging runtime.",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W7135218932",
+     "title": "Contextual High-throughput 3D Volume Electron Microscopy Data Acquisition Using Artificial Intelligence",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4411207081",
+     "title": "Three-Dimensional Reconstruction of Serial Block-Face Scanning Electron Microscopy Using Semantic Segmentation based on Semi-Supervised Deep Learning.",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4313496394",
+     "title": "CELR: Cloud Enhanced Local Reconstruction from low-dose sparse Scanning Electron Microscopy images",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4410452027",
+     "title": "Contextual High-Throughput 3D Volume Electron Microscopy Data Acquisition Using Artificial Intelligence",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4393964217",
+     "title": "Arkitekt : Une plateforme logicielle open-source pour la gestion de pipelines d'analyse en bioimagerie",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W7212000097",
+     "title": "Uncertainty-Aware Semantic Segmentation of Serial Block-Face Scanning Electron Microscopy Images and Three-Dimensional Analysis Method Using Reconstructed Segmentation and Uncertainty Volumes.",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4413426282",
+     "title": "Contextual High-Throughput 3D Volume Electron Microscopy Data Acquisition Using Artificial Intelligence",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4205688646",
+     "title": "An Evaluation Framework Combining Real-Time Transmission Electron Microscopy and Integrated Machine Learning-Particle Filter Estimation Enables Detection and Quantitative Tracking of Nanoscale Defects During Plastic Deformation Processes",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W3119177669",
+     "title": "Learning Guided Electron Microscopy with Active Acquisition",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4285300991",
+     "title": "Notes and References",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4379473005",
+     "title": "In situ electron microscopy: modalities of dynamic measurements to capture fundamental physical or chemical processes down to the atomic scale",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W4407606318",
+     "title": "Artificial intelligence and deep learning in electron microscopy",
+     "url": null
+    },
+    {
+     "id": "https://openalex.org/W7043984624",
+     "title": "Two-Dimensional Materials for Water Treatment",
+     "url": null
+    }
+   ]
+  },
+  {
+   "time_utc": "2026-12-16T15:59:05.388Z",
+   "tool": "export_papers_bibtex",
+   "input": {
+    "paper_ids": [
+     "41461905",
+     "2101.02746",
+     "32252851",
+     "27150131",
+     "2004.02786",
+     "42912489",
+     "29550673",
+     "2207.10173",
+     "2306.11853",
+     "39405188",
+     "2508.18975",
+     "2301.07743",
+     "39018401",
+     "2606.29592"
+    ]
+   },
+   "error": false,
+   "papers_returned": []
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+  "rule": "FOLLOW-UP: does matching brightness to the training images repair adaptive sampling?\n\nFixed before running (16 Dec 2026):\n - Rule: after the 20% random preview, multiply pixel values so the preview's mean equals the median mean of the 64 training\n   images (0.231). Only measured pixels are used. For random sampling the 40% mask's own mean is used. Nothing is retrained and\n   every locked threshold stays the same.\n - Main check: the 22 images from the earlier pilot test. They were not used to train or tune these models, nor to find this\n   rule, but they are not untouched: the pilot model was scored on them.\n - Main number: adaptive 40% F1, with the rule minus without, paired bootstrap over images (5,000 draws).\n - The 18 final-test images are also reported, but they suggested the rule, so they cannot confirm it.",
+  "results": {
+    "pilot_22": {
+      "adaptive 30% as locked": {
+        "f1": 0.8637632607481853,
+        "precision": 0.9382581271227559,
+        "recall": 0.8002276019035796,
+        "worst_image_f1": 0.5634674922600619
+      },
+      "adaptive 30% fixed": {
+        "f1": 0.909601165740191,
+        "precision": 0.9508067245853549,
+        "recall": 0.8718187461204221,
+        "worst_image_f1": 0.8869346733668342
+      },
+      "adaptive 40% as locked": {
+        "f1": 0.9087874219254792,
+        "precision": 0.9475634403772738,
+        "recall": 0.8730602110490379,
+        "worst_image_f1": 0.6578947368421053
+      },
+      "adaptive 40% fixed": {
+        "f1": 0.9412193091968373,
+        "precision": 0.9465369324126386,
+        "recall": 0.93596110076557,
+        "worst_image_f1": 0.9185360094451004
+      },
+      "direct 40% as locked": {
+        "f1": 0.8858558178752108,
+        "precision": 0.9027926960257787,
+        "recall": 0.8695427270846265,
+        "worst_image_f1": 0.8020698576972833
+      },
+      "direct 40% fixed": {
+        "f1": 0.9083354972734354,
+        "precision": 0.911982479924914,
+        "recall": 0.9047175667287399,
+        "worst_image_f1": 0.8822055137844611
+      },
+      "fix effect": {
+        "adaptive 30%": {
+          "difference": 0.045837904992005685,
+          "ci": [
+            0.016846042855457405,
+            0.0843570504456357
+          ],
+          "better_on": 16
+        },
+        "adaptive 40%": {
+          "difference": 0.03243188727135804,
+          "ci": [
+            0.009886568271722634,
+            0.061676670519833846
+          ],
+          "better_on": 14
+        },
+        "direct 40%": {
+          "difference": 0.022479679398224595,
+          "ci": [
+            0.011092959912844503,
+            0.03622390009929315
+          ],
+          "better_on": 20
+        }
+      },
+      "adaptive minus random at 40%": {
+        "as locked": {
+          "difference": 0.022931604050268395,
+          "ci": [
+            0.004276397793558415,
+            0.03757119880854304
+          ],
+          "better_on": 17
+        },
+        "both fixed": {
+          "difference": 0.03288381192340184,
+          "ci": [
+            0.027997167118571798,
+            0.037759384552389245
+          ],
+          "better_on": 22
+        }
+      }
+    },
+    "final_18": {
+      "adaptive 30% as locked": {
+        "f1": 0.8505420054200542,
+        "precision": 0.9412205727995202,
+        "recall": 0.7758002719070572,
+        "worst_image_f1": 0.5688350983358548
+      },
+      "adaptive 30% fixed": {
+        "f1": 0.9112996529116854,
+        "precision": 0.9493772599437525,
+        "recall": 0.8761586948461253,
+        "worst_image_f1": 0.8848641655886158
+      },
+      "adaptive 40% as locked": {
+        "f1": 0.9020910689857339,
+        "precision": 0.9537190082644628,
+        "recall": 0.8557656655543197,
+        "worst_image_f1": 0.6647807637906648
+      },
+      "adaptive 40% fixed": {
+        "f1": 0.9436689930209372,
+        "precision": 0.9516149302500942,
+        "recall": 0.935854653318502,
+        "worst_image_f1": 0.9260869565217391
+      },
+      "direct 40% as locked": {
+        "f1": 0.8853547933831513,
+        "precision": 0.916071900607983,
+        "recall": 0.8566308243727598,
+        "worst_image_f1": 0.799492385786802
+      },
+      "direct 40% fixed": {
+        "f1": 0.9086502609992543,
+        "precision": 0.9137607799025121,
+        "recall": 0.903596588802373,
+        "worst_image_f1": 0.8854041013268998
+      },
+      "fix effect": {
+        "adaptive 30%": {
+          "difference": 0.06075764749163115,
+          "ci": [
+            0.028056148242510744,
+            0.10264971603242835
+          ],
+          "better_on": 14
+        },
+        "adaptive 40%": {
+          "difference": 0.04157792403520333,
+          "ci": [
+            0.015076158976454602,
+            0.07747034150841633
+          ],
+          "better_on": 14
+        },
+        "direct 40%": {
+          "difference": 0.023295467616103016,
+          "ci": [
+            0.012382492926232525,
+            0.03661994658147291
+          ],
+          "better_on": 17
+        }
+      },
+      "adaptive minus random at 40%": {
+        "as locked": {
+          "difference": 0.016736275602582618,
+          "ci": [
+            -0.005374044465397792,
+            0.034766755254517834
+          ],
+          "better_on": 14
+        },
+        "both fixed": {
+          "difference": 0.03501873202168293,
+          "ci": [
+            0.031851039166734416,
+            0.03818981722773479
+          ],
+          "better_on": 18
+        }
+      }
+    }
+  }
+}

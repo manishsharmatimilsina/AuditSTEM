@@ -1,0 +1,9 @@
+.venv
+.git
+var
+previous-submissions
+data-quality-audit
+test-artifacts
+**/__pycache__
+.env
+.local-credentials

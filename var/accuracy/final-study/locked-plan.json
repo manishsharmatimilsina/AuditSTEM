@@ -1,0 +1,149 @@
+{
+  "status": "locked_before_confirmation",
+  "locked_at": "2026-12-15T22:19:12",
+  "image_ids": [
+    36,
+    38,
+    41,
+    45,
+    47,
+    55,
+    59,
+    60,
+    62,
+    68,
+    74,
+    81,
+    82,
+    91,
+    93,
+    95,
+    102,
+    106
+  ],
+  "mask_seeds": [
+    125,
+    126,
+    127
+  ],
+  "arms": [
+    "direct",
+    "reconstruction-mask",
+    "adaptive:strongest-r10-e25"
+  ],
+  "policy": {
+    "rank": "strongest",
+    "radius": 10,
+    "explore": 0.25
+  },
+  "checkpoints": {
+    "direct": "8c4f2ae3f58b66939ecde8ca7d661630b966a0c8accd869f613a62d451f1ad1d",
+    "reconstruction-mask": "65a15e49fbee5414104aaf1d199df1bcbe1d369e289d6ad65d7871540a3454a2"
+  },
+  "study_script_sha256": "2a32833edea359c2b50c5d3912df51d1d14157657d9a8427b97b37d04c050d3e",
+  "operating_points": [
+    {
+      "arm": "adaptive:strongest-r10-e25",
+      "fraction": 0.3,
+      "threshold": 0.97,
+      "radius": 6
+    },
+    {
+      "arm": "adaptive:strongest-r10-e25",
+      "fraction": 0.4,
+      "threshold": 0.96,
+      "radius": 6
+    },
+    {
+      "arm": "adaptive:strongest-r10-e25",
+      "fraction": 0.5,
+      "threshold": 0.935,
+      "radius": 6
+    },
+    {
+      "arm": "direct",
+      "fraction": 0.1,
+      "threshold": 0.8525,
+      "radius": 6
+    },
+    {
+      "arm": "direct",
+      "fraction": 0.2,
+      "threshold": 0.9575,
+      "radius": 6
+    },
+    {
+      "arm": "direct",
+      "fraction": 0.3,
+      "threshold": 0.935,
+      "radius": 6
+    },
+    {
+      "arm": "direct",
+      "fraction": 0.4,
+      "threshold": 0.965,
+      "radius": 6
+    },
+    {
+      "arm": "direct",
+      "fraction": 0.5,
+      "threshold": 0.9675,
+      "radius": 6
+    },
+    {
+      "arm": "direct",
+      "fraction": 1.0,
+      "threshold": 0.9725,
+      "radius": 6
+    },
+    {
+      "arm": "reconstruction-mask",
+      "fraction": 0.1,
+      "threshold": 0.8,
+      "radius": 6
+    },
+    {
+      "arm": "reconstruction-mask",
+      "fraction": 0.2,
+      "threshold": 0.945,
+      "radius": 6
+    },
+    {
+      "arm": "reconstruction-mask",
+      "fraction": 0.3,
+      "threshold": 0.8575,
+      "radius": 6
+    },
+    {
+      "arm": "reconstruction-mask",
+      "fraction": 0.4,
+      "threshold": 0.55,
+      "radius": 6
+    },
+    {
+      "arm": "reconstruction-mask",
+      "fraction": 0.5,
+      "threshold": 0.55,
+      "radius": 6
+    },
+    {
+      "arm": "reconstruction-mask",
+      "fraction": 1.0,
+      "threshold": 0.55,
+      "radius": 6
+    }
+  ],
+  "primary_endpoint": "pooled F1 at 40% observed; paired image bootstrap differences",
+  "comparisons": [
+    [
+      "direct",
+      "reconstruction-mask"
+    ],
+    [
+      "adaptive:strongest-r10-e25",
+      "direct"
+    ]
+  ],
+  "matching_tolerance_pixels": 4,
+  "selection": "development fields 27/28/31 only: recon by mean F1 at 20-50%, policy by mean F1 at 30-50%"
+}

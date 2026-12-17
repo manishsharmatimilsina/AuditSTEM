@@ -1,0 +1,385 @@
+group,image,arm,fraction,detections,agree_tp,agree_fp,agree_fn,true_tp,true_fp,true_fn
+other day,1,direct,1.0,1648,,,,,,
+other day,1,direct,0.2,753,514.0,239.0,1134.0,,,
+other day,1,direct,0.3,1049,746.0,303.0,902.0,,,
+other day,1,direct,0.4,1062,812.0,250.0,836.0,,,
+other day,1,direct,0.5,1135,909.0,226.0,739.0,,,
+other day,1,adaptive,0.3,781,574.0,207.0,1074.0,,,
+other day,1,adaptive,0.4,949,733.0,216.0,915.0,,,
+other day,1,adaptive,0.5,1193,920.0,273.0,728.0,,,
+other day,8,direct,1.0,989,,,,,,
+other day,8,direct,0.2,539,266.0,273.0,723.0,,,
+other day,8,direct,0.3,816,428.0,388.0,561.0,,,
+other day,8,direct,0.4,753,475.0,278.0,514.0,,,
+other day,8,direct,0.5,798,524.0,274.0,465.0,,,
+other day,8,adaptive,0.3,453,267.0,186.0,722.0,,,
+other day,8,adaptive,0.4,558,385.0,173.0,604.0,,,
+other day,8,adaptive,0.5,761,503.0,258.0,486.0,,,
+other day,15,direct,1.0,1869,,,,,,
+other day,15,direct,0.2,746,557.0,189.0,1312.0,,,
+other day,15,direct,0.3,1189,888.0,301.0,981.0,,,
+other day,15,direct,0.4,1232,959.0,273.0,910.0,,,
+other day,15,direct,0.5,1287,1044.0,243.0,825.0,,,
+other day,15,adaptive,0.3,774,615.0,159.0,1254.0,,,
+other day,15,adaptive,0.4,1016,827.0,189.0,1042.0,,,
+other day,15,adaptive,0.5,1273,1039.0,234.0,830.0,,,
+other day,23,direct,1.0,1364,,,,,,
+other day,23,direct,0.2,634,362.0,272.0,1002.0,,,
+other day,23,direct,0.3,1028,628.0,400.0,736.0,,,
+other day,23,direct,0.4,989,687.0,302.0,677.0,,,
+other day,23,direct,0.5,1058,756.0,302.0,608.0,,,
+other day,23,adaptive,0.3,574,398.0,176.0,966.0,,,
+other day,23,adaptive,0.4,789,556.0,233.0,808.0,,,
+other day,23,adaptive,0.5,1031,719.0,312.0,645.0,,,
+other day,30,direct,1.0,411,,,,,,
+other day,30,direct,0.2,404,108.0,296.0,303.0,,,
+other day,30,direct,0.3,618,184.0,434.0,227.0,,,
+other day,30,direct,0.4,466,206.0,260.0,205.0,,,
+other day,30,direct,0.5,427,230.0,197.0,181.0,,,
+other day,30,adaptive,0.3,254,112.0,142.0,299.0,,,
+other day,30,adaptive,0.4,381,162.0,219.0,249.0,,,
+other day,30,adaptive,0.5,587,224.0,363.0,187.0,,,
+other day,37,direct,1.0,1852,,,,,,
+other day,37,direct,0.2,773,577.0,196.0,1275.0,,,
+other day,37,direct,0.3,1120,857.0,263.0,995.0,,,
+other day,37,direct,0.4,1145,925.0,220.0,927.0,,,
+other day,37,direct,0.5,1236,1015.0,221.0,837.0,,,
+other day,37,adaptive,0.3,770,612.0,158.0,1240.0,,,
+other day,37,adaptive,0.4,997,801.0,196.0,1051.0,,,
+other day,37,adaptive,0.5,1256,1022.0,234.0,830.0,,,
+other day,44,direct,1.0,1622,,,,,,
+other day,44,direct,0.2,799,529.0,270.0,1093.0,,,
+other day,44,direct,0.3,1125,769.0,356.0,853.0,,,
+other day,44,direct,0.4,1125,833.0,292.0,789.0,,,
+other day,44,direct,0.5,1169,911.0,258.0,711.0,,,
+other day,44,adaptive,0.3,734,546.0,188.0,1076.0,,,
+other day,44,adaptive,0.4,958,702.0,256.0,920.0,,,
+other day,44,adaptive,0.5,1198,895.0,303.0,727.0,,,
+other day,51,direct,1.0,2000,,,,,,
+other day,51,direct,0.2,791,533.0,258.0,1467.0,,,
+other day,51,direct,0.3,1379,920.0,459.0,1080.0,,,
+other day,51,direct,0.4,1431,1044.0,387.0,956.0,,,
+other day,51,direct,0.5,1619,1209.0,410.0,791.0,,,
+other day,51,adaptive,0.3,868,621.0,247.0,1379.0,,,
+other day,51,adaptive,0.4,1208,871.0,337.0,1129.0,,,
+other day,51,adaptive,0.5,1676,1151.0,525.0,849.0,,,
+other day,59,direct,1.0,2000,,,,,,
+other day,59,direct,0.2,828,591.0,237.0,1409.0,,,
+other day,59,direct,0.3,1283,950.0,333.0,1050.0,,,
+other day,59,direct,0.4,1345,1051.0,294.0,949.0,,,
+other day,59,direct,0.5,1444,1160.0,284.0,840.0,,,
+other day,59,adaptive,0.3,878,682.0,196.0,1318.0,,,
+other day,59,adaptive,0.4,1141,919.0,222.0,1081.0,,,
+other day,59,adaptive,0.5,1515,1210.0,305.0,790.0,,,
+other day,66,direct,1.0,1433,,,,,,
+other day,66,direct,0.2,747,415.0,332.0,1018.0,,,
+other day,66,direct,0.3,1186,690.0,496.0,743.0,,,
+other day,66,direct,0.4,1101,730.0,371.0,703.0,,,
+other day,66,direct,0.5,1118,805.0,313.0,628.0,,,
+other day,66,adaptive,0.3,671,445.0,226.0,988.0,,,
+other day,66,adaptive,0.4,892,601.0,291.0,832.0,,,
+other day,66,adaptive,0.5,1236,791.0,445.0,642.0,,,
+other day,73,direct,1.0,946,,,,,,
+other day,73,direct,0.2,551,259.0,292.0,687.0,,,
+other day,73,direct,0.3,907,456.0,451.0,490.0,,,
+other day,73,direct,0.4,797,508.0,289.0,438.0,,,
+other day,73,direct,0.5,818,569.0,249.0,377.0,,,
+other day,73,adaptive,0.3,458,279.0,179.0,667.0,,,
+other day,73,adaptive,0.4,666,392.0,274.0,554.0,,,
+other day,73,adaptive,0.5,926,528.0,398.0,418.0,,,
+other day,80,direct,1.0,1542,,,,,,
+other day,80,direct,0.2,660,391.0,269.0,1151.0,,,
+other day,80,direct,0.3,1138,701.0,437.0,841.0,,,
+other day,80,direct,0.4,1098,791.0,307.0,751.0,,,
+other day,80,direct,0.5,1200,904.0,296.0,638.0,,,
+other day,80,adaptive,0.3,647,443.0,204.0,1099.0,,,
+other day,80,adaptive,0.4,882,625.0,257.0,917.0,,,
+other day,80,adaptive,0.5,1253,831.0,422.0,711.0,,,
+other day,87,direct,1.0,1297,,,,,,
+other day,87,direct,0.2,697,372.0,325.0,925.0,,,
+other day,87,direct,0.3,1151,635.0,516.0,662.0,,,
+other day,87,direct,0.4,1014,674.0,340.0,623.0,,,
+other day,87,direct,0.5,1061,752.0,309.0,545.0,,,
+other day,87,adaptive,0.3,600,394.0,206.0,903.0,,,
+other day,87,adaptive,0.4,833,545.0,288.0,752.0,,,
+other day,87,adaptive,0.5,1138,729.0,409.0,568.0,,,
+other day,95,direct,1.0,1794,,,,,,
+other day,95,direct,0.2,827,549.0,278.0,1245.0,,,
+other day,95,direct,0.3,1203,824.0,379.0,970.0,,,
+other day,95,direct,0.4,1238,918.0,320.0,876.0,,,
+other day,95,direct,0.5,1302,1015.0,287.0,779.0,,,
+other day,95,adaptive,0.3,813,602.0,211.0,1192.0,,,
+other day,95,adaptive,0.4,1028,766.0,262.0,1028.0,,,
+other day,95,adaptive,0.5,1344,1020.0,324.0,774.0,,,
+other day,102,direct,1.0,1791,,,,,,
+other day,102,direct,0.2,696,498.0,198.0,1293.0,,,
+other day,102,direct,0.3,1084,808.0,276.0,983.0,,,
+other day,102,direct,0.4,1075,860.0,215.0,931.0,,,
+other day,102,direct,0.5,1165,957.0,208.0,834.0,,,
+other day,102,adaptive,0.3,726,568.0,158.0,1223.0,,,
+other day,102,adaptive,0.4,931,742.0,189.0,1049.0,,,
+other day,102,adaptive,0.5,1154,936.0,218.0,855.0,,,
+other day,109,direct,1.0,2000,,,,,,
+other day,109,direct,0.2,955,622.0,333.0,1378.0,,,
+other day,109,direct,0.3,1421,954.0,467.0,1046.0,,,
+other day,109,direct,0.4,1543,1093.0,450.0,907.0,,,
+other day,109,direct,0.5,1693,1248.0,445.0,752.0,,,
+other day,109,adaptive,0.3,1047,732.0,315.0,1268.0,,,
+other day,109,adaptive,0.4,1356,953.0,403.0,1047.0,,,
+other day,109,adaptive,0.5,1707,1193.0,514.0,807.0,,,
+other day,116,direct,1.0,1196,,,,,,
+other day,116,direct,0.2,599,297.0,302.0,899.0,,,
+other day,116,direct,0.3,1022,512.0,510.0,684.0,,,
+other day,116,direct,0.4,914,618.0,296.0,578.0,,,
+other day,116,direct,0.5,990,722.0,268.0,474.0,,,
+other day,116,adaptive,0.3,501,317.0,184.0,879.0,,,
+other day,116,adaptive,0.4,735,469.0,266.0,727.0,,,
+other day,116,adaptive,0.5,1095,630.0,465.0,566.0,,,
+other day,124,direct,1.0,2000,,,,,,
+other day,124,direct,0.2,891,584.0,307.0,1416.0,,,
+other day,124,direct,0.3,1456,971.0,485.0,1029.0,,,
+other day,124,direct,0.4,1532,1124.0,408.0,876.0,,,
+other day,124,direct,0.5,1637,1240.0,397.0,760.0,,,
+other day,124,adaptive,0.3,918,660.0,258.0,1340.0,,,
+other day,124,adaptive,0.4,1289,915.0,374.0,1085.0,,,
+other day,124,adaptive,0.5,1702,1174.0,528.0,826.0,,,
+other day,131,direct,1.0,2000,,,,,,
+other day,131,direct,0.2,965,616.0,349.0,1384.0,,,
+other day,131,direct,0.3,1514,983.0,531.0,1017.0,,,
+other day,131,direct,0.4,1621,1133.0,488.0,867.0,,,
+other day,131,direct,0.5,1807,1293.0,514.0,707.0,,,
+other day,131,adaptive,0.3,1046,736.0,310.0,1264.0,,,
+other day,131,adaptive,0.4,1391,973.0,418.0,1027.0,,,
+other day,131,adaptive,0.5,1778,1223.0,555.0,777.0,,,
+other day,138,direct,1.0,2000,,,,,,
+other day,138,direct,0.2,915,623.0,292.0,1377.0,,,
+other day,138,direct,0.3,1385,974.0,411.0,1026.0,,,
+other day,138,direct,0.4,1488,1098.0,390.0,902.0,,,
+other day,138,direct,0.5,1617,1228.0,389.0,772.0,,,
+other day,138,adaptive,0.3,969,711.0,258.0,1289.0,,,
+other day,138,adaptive,0.4,1316,984.0,332.0,1016.0,,,
+other day,138,adaptive,0.5,1696,1231.0,465.0,769.0,,,
+other day,145,direct,1.0,2000,,,,,,
+other day,145,direct,0.2,896,587.0,309.0,1413.0,,,
+other day,145,direct,0.3,1377,941.0,436.0,1059.0,,,
+other day,145,direct,0.4,1464,1067.0,397.0,933.0,,,
+other day,145,direct,0.5,1622,1197.0,425.0,803.0,,,
+other day,145,adaptive,0.3,982,692.0,290.0,1308.0,,,
+other day,145,adaptive,0.4,1295,941.0,354.0,1059.0,,,
+other day,145,adaptive,0.5,1644,1187.0,457.0,813.0,,,
+other day,152,direct,1.0,1672,,,,,,
+other day,152,direct,0.2,783,479.0,304.0,1193.0,,,
+other day,152,direct,0.3,1305,805.0,500.0,867.0,,,
+other day,152,direct,0.4,1269,881.0,388.0,791.0,,,
+other day,152,direct,0.5,1379,1001.0,378.0,671.0,,,
+other day,152,adaptive,0.3,743,526.0,217.0,1146.0,,,
+other day,152,adaptive,0.4,1056,723.0,333.0,949.0,,,
+other day,152,adaptive,0.5,1435,950.0,485.0,722.0,,,
+other day,160,direct,1.0,2000,,,,,,
+other day,160,direct,0.2,913,596.0,317.0,1404.0,,,
+other day,160,direct,0.3,1423,967.0,456.0,1033.0,,,
+other day,160,direct,0.4,1503,1110.0,393.0,890.0,,,
+other day,160,direct,0.5,1652,1248.0,404.0,752.0,,,
+other day,160,adaptive,0.3,973,697.0,276.0,1303.0,,,
+other day,160,adaptive,0.4,1306,955.0,351.0,1045.0,,,
+other day,160,adaptive,0.5,1690,1194.0,496.0,806.0,,,
+other day,167,direct,1.0,1935,,,,,,
+other day,167,direct,0.2,866,633.0,233.0,1302.0,,,
+other day,167,direct,0.3,1304,928.0,376.0,1007.0,,,
+other day,167,direct,0.4,1285,982.0,303.0,953.0,,,
+other day,167,direct,0.5,1354,1086.0,268.0,849.0,,,
+other day,167,adaptive,0.3,871,702.0,169.0,1233.0,,,
+other day,167,adaptive,0.4,1147,904.0,243.0,1031.0,,,
+other day,167,adaptive,0.5,1505,1148.0,357.0,787.0,,,
+other day,174,direct,1.0,1984,,,,,,
+other day,174,direct,0.2,767,583.0,184.0,1401.0,,,
+other day,174,direct,0.3,1159,886.0,273.0,1098.0,,,
+other day,174,direct,0.4,1180,945.0,235.0,1039.0,,,
+other day,174,direct,0.5,1281,1055.0,226.0,929.0,,,
+other day,174,adaptive,0.3,810,645.0,165.0,1339.0,,,
+other day,174,adaptive,0.4,1044,832.0,212.0,1152.0,,,
+other day,174,adaptive,0.5,1329,1060.0,269.0,924.0,,,
+other day,181,direct,1.0,1164,,,,,,
+other day,181,direct,0.2,618,271.0,347.0,893.0,,,
+other day,181,direct,0.3,1058,483.0,575.0,681.0,,,
+other day,181,direct,0.4,941,566.0,375.0,598.0,,,
+other day,181,direct,0.5,1005,668.0,337.0,496.0,,,
+other day,181,adaptive,0.3,507,287.0,220.0,877.0,,,
+other day,181,adaptive,0.4,766,424.0,342.0,740.0,,,
+other day,181,adaptive,0.5,1146,590.0,556.0,574.0,,,
+other day,188,direct,1.0,1497,,,,,,
+other day,188,direct,0.2,745,456.0,289.0,1041.0,,,
+other day,188,direct,0.3,1156,719.0,437.0,778.0,,,
+other day,188,direct,0.4,1082,769.0,313.0,728.0,,,
+other day,188,direct,0.5,1124,828.0,296.0,669.0,,,
+other day,188,adaptive,0.3,676,469.0,207.0,1028.0,,,
+other day,188,adaptive,0.4,929,640.0,289.0,857.0,,,
+other day,188,adaptive,0.5,1174,835.0,339.0,662.0,,,
+other day,196,direct,1.0,2000,,,,,,
+other day,196,direct,0.2,806,562.0,244.0,1438.0,,,
+other day,196,direct,0.3,1299,938.0,361.0,1062.0,,,
+other day,196,direct,0.4,1357,1026.0,331.0,974.0,,,
+other day,196,direct,0.5,1485,1155.0,330.0,845.0,,,
+other day,196,adaptive,0.3,829,630.0,199.0,1370.0,,,
+other day,196,adaptive,0.4,1128,854.0,274.0,1146.0,,,
+other day,196,adaptive,0.5,1532,1130.0,402.0,870.0,,,
+other day,203,direct,1.0,1968,,,,,,
+other day,203,direct,0.2,735,528.0,207.0,1440.0,,,
+other day,203,direct,0.3,1264,915.0,349.0,1053.0,,,
+other day,203,direct,0.4,1287,988.0,299.0,980.0,,,
+other day,203,direct,0.5,1373,1099.0,274.0,869.0,,,
+other day,203,adaptive,0.3,799,627.0,172.0,1341.0,,,
+other day,203,adaptive,0.4,1061,828.0,233.0,1140.0,,,
+other day,203,adaptive,0.5,1410,1080.0,330.0,888.0,,,
+other day,210,direct,1.0,2000,,,,,,
+other day,210,direct,0.2,833,560.0,273.0,1440.0,,,
+other day,210,direct,0.3,1347,925.0,422.0,1075.0,,,
+other day,210,direct,0.4,1399,1032.0,367.0,968.0,,,
+other day,210,direct,0.5,1599,1198.0,401.0,802.0,,,
+other day,210,adaptive,0.3,862,629.0,233.0,1371.0,,,
+other day,210,adaptive,0.4,1202,882.0,320.0,1118.0,,,
+other day,210,adaptive,0.5,1581,1140.0,441.0,860.0,,,
+marked test images,36,direct,1.0,153,,,,148.0,5.0,0.0
+marked test images,36,direct,0.2,164,110.0,54.0,43.0,106.0,58.0,42.0
+marked test images,36,direct,0.3,161,131.0,30.0,22.0,127.0,34.0,21.0
+marked test images,36,direct,0.4,153,141.0,12.0,12.0,137.0,16.0,11.0
+marked test images,36,direct,0.5,144,140.0,4.0,13.0,135.0,9.0,13.0
+marked test images,36,adaptive,0.3,140,136.0,4.0,17.0,132.0,8.0,16.0
+marked test images,36,adaptive,0.4,151,145.0,6.0,8.0,141.0,10.0,7.0
+marked test images,36,adaptive,0.5,151,148.0,3.0,5.0,144.0,7.0,4.0
+marked test images,38,direct,1.0,171,,,,166.0,5.0,1.0
+marked test images,38,direct,0.2,176,130.0,46.0,41.0,128.0,48.0,39.0
+marked test images,38,direct,0.3,167,148.0,19.0,23.0,145.0,22.0,22.0
+marked test images,38,direct,0.4,162,153.0,9.0,18.0,150.0,12.0,17.0
+marked test images,38,direct,0.5,167,161.0,6.0,10.0,157.0,10.0,10.0
+marked test images,38,adaptive,0.3,164,158.0,6.0,13.0,155.0,9.0,12.0
+marked test images,38,adaptive,0.4,169,164.0,5.0,7.0,162.0,7.0,5.0
+marked test images,38,adaptive,0.5,167,167.0,0.0,4.0,164.0,3.0,3.0
+marked test images,41,direct,1.0,135,,,,132.0,3.0,3.0
+marked test images,41,direct,0.2,151,89.0,62.0,46.0,90.0,61.0,45.0
+marked test images,41,direct,0.3,142,107.0,35.0,28.0,106.0,36.0,29.0
+marked test images,41,direct,0.4,128,113.0,15.0,22.0,113.0,15.0,22.0
+marked test images,41,direct,0.5,128,120.0,8.0,15.0,119.0,9.0,16.0
+marked test images,41,adaptive,0.3,119,115.0,4.0,20.0,113.0,6.0,22.0
+marked test images,41,adaptive,0.4,126,123.0,3.0,12.0,121.0,5.0,14.0
+marked test images,41,adaptive,0.5,128,128.0,0.0,7.0,126.0,2.0,9.0
+marked test images,45,direct,1.0,154,,,,146.0,8.0,0.0
+marked test images,45,direct,0.2,150,99.0,51.0,55.0,95.0,55.0,51.0
+marked test images,45,direct,0.3,158,129.0,29.0,25.0,124.0,34.0,22.0
+marked test images,45,direct,0.4,147,135.0,12.0,19.0,131.0,16.0,15.0
+marked test images,45,direct,0.5,152,143.0,9.0,11.0,138.0,14.0,8.0
+marked test images,45,adaptive,0.3,133,130.0,3.0,24.0,125.0,8.0,21.0
+marked test images,45,adaptive,0.4,145,141.0,4.0,13.0,135.0,10.0,11.0
+marked test images,45,adaptive,0.5,148,147.0,1.0,7.0,141.0,7.0,5.0
+marked test images,47,direct,1.0,172,,,,168.0,4.0,1.0
+marked test images,47,direct,0.2,167,117.0,50.0,55.0,115.0,52.0,54.0
+marked test images,47,direct,0.3,166,141.0,25.0,31.0,138.0,28.0,31.0
+marked test images,47,direct,0.4,160,153.0,7.0,19.0,150.0,10.0,19.0
+marked test images,47,direct,0.5,166,162.0,4.0,10.0,159.0,7.0,10.0
+marked test images,47,adaptive,0.3,150,146.0,4.0,26.0,143.0,7.0,26.0
+marked test images,47,adaptive,0.4,161,156.0,5.0,16.0,152.0,9.0,17.0
+marked test images,47,adaptive,0.5,169,169.0,0.0,3.0,165.0,4.0,4.0
+marked test images,55,direct,1.0,158,,,,151.0,7.0,1.0
+marked test images,55,direct,0.2,160,112.0,48.0,46.0,108.0,52.0,44.0
+marked test images,55,direct,0.3,162,134.0,28.0,24.0,130.0,32.0,22.0
+marked test images,55,direct,0.4,153,141.0,12.0,17.0,138.0,15.0,14.0
+marked test images,55,direct,0.5,151,146.0,5.0,12.0,142.0,9.0,10.0
+marked test images,55,adaptive,0.3,140,134.0,6.0,24.0,130.0,10.0,22.0
+marked test images,55,adaptive,0.4,151,147.0,4.0,11.0,142.0,9.0,10.0
+marked test images,55,adaptive,0.5,154,152.0,2.0,6.0,148.0,6.0,4.0
+marked test images,59,direct,1.0,160,,,,154.0,6.0,2.0
+marked test images,59,direct,0.2,175,114.0,61.0,46.0,111.0,64.0,45.0
+marked test images,59,direct,0.3,156,136.0,20.0,24.0,132.0,24.0,24.0
+marked test images,59,direct,0.4,155,145.0,10.0,15.0,141.0,14.0,15.0
+marked test images,59,direct,0.5,153,149.0,4.0,11.0,146.0,7.0,10.0
+marked test images,59,adaptive,0.3,136,135.0,1.0,25.0,133.0,3.0,23.0
+marked test images,59,adaptive,0.4,149,147.0,2.0,13.0,143.0,6.0,13.0
+marked test images,59,adaptive,0.5,152,152.0,0.0,8.0,148.0,4.0,8.0
+marked test images,60,direct,1.0,166,,,,161.0,5.0,1.0
+marked test images,60,direct,0.2,171,119.0,52.0,47.0,114.0,57.0,48.0
+marked test images,60,direct,0.3,155,134.0,21.0,32.0,129.0,26.0,33.0
+marked test images,60,direct,0.4,156,148.0,8.0,18.0,143.0,13.0,19.0
+marked test images,60,direct,0.5,159,154.0,5.0,12.0,149.0,10.0,13.0
+marked test images,60,adaptive,0.3,143,141.0,2.0,25.0,136.0,7.0,26.0
+marked test images,60,adaptive,0.4,153,151.0,2.0,15.0,146.0,7.0,16.0
+marked test images,60,adaptive,0.5,160,159.0,1.0,7.0,154.0,6.0,8.0
+marked test images,62,direct,1.0,133,,,,130.0,3.0,2.0
+marked test images,62,direct,0.2,133,93.0,40.0,40.0,93.0,40.0,39.0
+marked test images,62,direct,0.3,141,115.0,26.0,18.0,113.0,28.0,19.0
+marked test images,62,direct,0.4,134,121.0,13.0,12.0,118.0,16.0,14.0
+marked test images,62,direct,0.5,136,127.0,9.0,6.0,124.0,12.0,8.0
+marked test images,62,adaptive,0.3,125,121.0,4.0,12.0,119.0,6.0,13.0
+marked test images,62,adaptive,0.4,130,127.0,3.0,6.0,125.0,5.0,7.0
+marked test images,62,adaptive,0.5,130,129.0,1.0,4.0,127.0,3.0,5.0
+marked test images,68,direct,1.0,145,,,,137.0,8.0,1.0
+marked test images,68,direct,0.2,151,101.0,50.0,44.0,95.0,56.0,43.0
+marked test images,68,direct,0.3,150,117.0,33.0,28.0,110.0,40.0,28.0
+marked test images,68,direct,0.4,137,125.0,12.0,20.0,118.0,19.0,20.0
+marked test images,68,direct,0.5,139,130.0,9.0,15.0,123.0,16.0,15.0
+marked test images,68,adaptive,0.3,128,124.0,4.0,21.0,117.0,11.0,21.0
+marked test images,68,adaptive,0.4,137,133.0,4.0,12.0,126.0,11.0,12.0
+marked test images,68,adaptive,0.5,141,138.0,3.0,7.0,131.0,10.0,7.0
+marked test images,74,direct,1.0,153,,,,146.0,7.0,1.0
+marked test images,74,direct,0.2,155,109.0,46.0,44.0,106.0,49.0,41.0
+marked test images,74,direct,0.3,153,134.0,19.0,19.0,129.0,24.0,18.0
+marked test images,74,direct,0.4,146,139.0,7.0,14.0,134.0,12.0,13.0
+marked test images,74,direct,0.5,147,143.0,4.0,10.0,138.0,9.0,9.0
+marked test images,74,adaptive,0.3,138,134.0,4.0,19.0,130.0,8.0,17.0
+marked test images,74,adaptive,0.4,146,142.0,4.0,11.0,137.0,9.0,10.0
+marked test images,74,adaptive,0.5,148,145.0,3.0,8.0,141.0,7.0,6.0
+marked test images,81,direct,1.0,159,,,,158.0,1.0,1.0
+marked test images,81,direct,0.2,155,102.0,53.0,57.0,103.0,52.0,56.0
+marked test images,81,direct,0.3,152,125.0,27.0,34.0,125.0,27.0,34.0
+marked test images,81,direct,0.4,153,145.0,8.0,14.0,145.0,8.0,14.0
+marked test images,81,direct,0.5,155,149.0,6.0,10.0,148.0,7.0,11.0
+marked test images,81,adaptive,0.3,140,136.0,4.0,23.0,136.0,4.0,23.0
+marked test images,81,adaptive,0.4,148,147.0,1.0,12.0,147.0,1.0,12.0
+marked test images,81,adaptive,0.5,154,153.0,1.0,6.0,153.0,1.0,6.0
+marked test images,82,direct,1.0,141,,,,132.0,9.0,0.0
+marked test images,82,direct,0.2,145,103.0,42.0,38.0,98.0,47.0,34.0
+marked test images,82,direct,0.3,141,116.0,25.0,25.0,109.0,32.0,23.0
+marked test images,82,direct,0.4,135,128.0,7.0,13.0,121.0,14.0,11.0
+marked test images,82,direct,0.5,136,129.0,7.0,12.0,123.0,13.0,9.0
+marked test images,82,adaptive,0.3,125,123.0,2.0,18.0,116.0,9.0,16.0
+marked test images,82,adaptive,0.4,140,136.0,4.0,5.0,128.0,12.0,4.0
+marked test images,82,adaptive,0.5,144,139.0,5.0,2.0,131.0,13.0,1.0
+marked test images,91,direct,1.0,160,,,,157.0,3.0,2.0
+marked test images,91,direct,0.2,167,127.0,40.0,33.0,125.0,42.0,34.0
+marked test images,91,direct,0.3,175,146.0,29.0,14.0,144.0,31.0,15.0
+marked test images,91,direct,0.4,165,154.0,11.0,6.0,152.0,13.0,7.0
+marked test images,91,direct,0.5,159,155.0,4.0,5.0,152.0,7.0,7.0
+marked test images,91,adaptive,0.3,152,146.0,6.0,14.0,145.0,7.0,14.0
+marked test images,91,adaptive,0.4,152,152.0,0.0,8.0,149.0,3.0,10.0
+marked test images,91,adaptive,0.5,157,156.0,1.0,4.0,153.0,4.0,6.0
+marked test images,93,direct,1.0,157,,,,155.0,2.0,0.0
+marked test images,93,direct,0.2,162,111.0,51.0,46.0,110.0,52.0,45.0
+marked test images,93,direct,0.3,155,136.0,19.0,21.0,135.0,20.0,20.0
+marked test images,93,direct,0.4,153,146.0,7.0,11.0,145.0,8.0,10.0
+marked test images,93,direct,0.5,152,149.0,3.0,8.0,148.0,4.0,7.0
+marked test images,93,adaptive,0.3,146,141.0,5.0,16.0,140.0,6.0,15.0
+marked test images,93,adaptive,0.4,148,147.0,1.0,10.0,146.0,2.0,9.0
+marked test images,93,adaptive,0.5,154,152.0,2.0,5.0,151.0,3.0,4.0
+marked test images,95,direct,1.0,140,,,,136.0,4.0,1.0
+marked test images,95,direct,0.2,156,108.0,48.0,32.0,106.0,50.0,31.0
+marked test images,95,direct,0.3,151,124.0,27.0,16.0,122.0,29.0,15.0
+marked test images,95,direct,0.4,132,125.0,7.0,15.0,124.0,8.0,13.0
+marked test images,95,direct,0.5,135,131.0,4.0,9.0,130.0,5.0,7.0
+marked test images,95,adaptive,0.3,132,126.0,6.0,14.0,123.0,9.0,14.0
+marked test images,95,adaptive,0.4,134,132.0,2.0,8.0,129.0,5.0,8.0
+marked test images,95,adaptive,0.5,136,135.0,1.0,5.0,132.0,4.0,5.0
+marked test images,102,direct,1.0,151,,,,150.0,1.0,0.0
+marked test images,102,direct,0.2,156,117.0,39.0,34.0,116.0,40.0,34.0
+marked test images,102,direct,0.3,154,132.0,22.0,19.0,131.0,23.0,19.0
+marked test images,102,direct,0.4,146,138.0,8.0,13.0,138.0,8.0,12.0
+marked test images,102,direct,0.5,146,141.0,5.0,10.0,141.0,5.0,9.0
+marked test images,102,adaptive,0.3,148,141.0,7.0,10.0,141.0,7.0,9.0
+marked test images,102,adaptive,0.4,152,146.0,6.0,5.0,146.0,6.0,4.0
+marked test images,102,adaptive,0.5,150,148.0,2.0,3.0,148.0,2.0,2.0
+marked test images,106,direct,1.0,160,,,,151.0,9.0,2.0
+marked test images,106,direct,0.2,157,111.0,46.0,49.0,104.0,53.0,49.0
+marked test images,106,direct,0.3,162,135.0,27.0,25.0,128.0,34.0,25.0
+marked test images,106,direct,0.4,164,148.0,16.0,12.0,139.0,25.0,14.0
+marked test images,106,direct,0.5,157,153.0,4.0,7.0,145.0,12.0,8.0
+marked test images,106,adaptive,0.3,148,143.0,5.0,17.0,135.0,13.0,18.0
+marked test images,106,adaptive,0.4,152,149.0,3.0,11.0,141.0,11.0,12.0
+marked test images,106,adaptive,0.5,158,156.0,2.0,4.0,148.0,10.0,5.0

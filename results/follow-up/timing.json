@@ -1,0 +1,32 @@
+{
+  "processor": "AMD64 Family 26 Model 36 Stepping 0, AuthenticAMD",
+  "torch_threads": 4,
+  "repeats": 5,
+  "seconds_per_image": {
+    "direct, 50%": {
+      "median_seconds": 3.950161799992202,
+      "min": 3.6885687000176404,
+      "max": 4.207275799999479
+    },
+    "rebuild first, 50%": {
+      "median_seconds": 3.7710246999922674,
+      "min": 3.341784499993082,
+      "max": 4.399626100028399
+    },
+    "adaptive, 30%": {
+      "median_seconds": 9.81951320002554,
+      "min": 7.613817999983439,
+      "max": 10.902752299996791
+    },
+    "adaptive, 40%": {
+      "median_seconds": 13.743711200018879,
+      "min": 12.4345737999829,
+      "max": 14.356229800003348
+    },
+    "adaptive, 50%": {
+      "median_seconds": 18.078986599983182,
+      "min": 15.495687600021483,
+      "max": 19.96694829998887
+    }
+  }
+}

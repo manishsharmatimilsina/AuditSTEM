@@ -1,0 +1,692 @@
+{
+  "rule": "FOLLOW-UP: do two ideas from SmartEM (Meirovitch et al., Nature Methods 2026) improve adaptive sampling?\n\nFixed before running (16 Dec 2026):\n - Idea 1, mixed training. SmartEM trains its network on images that mix fast and slow scans. Our detector was trained only on\n   evenly random pixels, but adaptive sampling gives it dense discs on a sparse background.\n     \"mixed\"   = locked detector + 1,200 more training steps; half of the 30/40/50% examples use adaptive patterns.\n     \"control\" = the same extra steps, crops and settings, with random patterns only. It shows what extra training alone does.\n - Idea 2, error network. SmartEM looks again where a second network predicts mistakes. \"errors\" trains a small network on the\n   64 training images to predict the detector's misses and false alarms. The sampling rule is unchanged; only the map differs.\n - Every arm uses the brightness correction (measured mean -> 0.231). Thresholds are tuned per arm on development images\n   27/28/31 only. The last training step is used, with no choice between checkpoints.\n - Main check: the 22 earlier pilot-test images (used before, so this is exploratory). Main numbers, F1 at 40% of pixels with a\n   paired image bootstrap: (1) mixed minus control, both looking at candidates; (2) errors minus candidates, both with \"mixed\".\n - The 18 final-test images are also reported, but they have been used before and cannot confirm anything new.\n\n  python accuracy/compare_smartem.py cache|train|evaluate CACHE_FOLDER      (the cache needs about 1.5 GB)",
+  "results": {
+    "development_3": {
+      "control candidates 0.3": {
+        "f1": 0.9177834118073162,
+        "precision": 0.944113263785395,
+        "recall": 0.8928823114869626,
+        "worst_image_f1": 0.9122807017543859,
+        "threshold": 0.9925
+      },
+      "control candidates 0.4": {
+        "f1": 0.9580542826929855,
+        "precision": 0.9583921015514809,
+        "recall": 0.9577167019027484,
+        "worst_image_f1": 0.9532497149372862,
+        "threshold": 0.9925
+      },
+      "control errors 0.3": {
+        "f1": 0.9154013015184381,
+        "precision": 0.9398663697104677,
+        "recall": 0.8921775898520085,
+        "worst_image_f1": 0.9027322404371585,
+        "threshold": 0.9925
+      },
+      "control errors 0.4": {
+        "f1": 0.9722124516355962,
+        "precision": 0.9705056179775281,
+        "recall": 0.9739252995066948,
+        "worst_image_f1": 0.9678899082568807,
+        "threshold": 0.9825
+      },
+      "control random 0.4": {
+        "f1": 0.9032474054235018,
+        "precision": 0.8603316326530612,
+        "recall": 0.9506694855532065,
+        "worst_image_f1": 0.8930131004366813,
+        "threshold": 0.9925
+      },
+      "locked candidates 0.3": {
+        "f1": 0.9180448364571848,
+        "precision": 0.9592933947772657,
+        "recall": 0.8801973220577872,
+        "worst_image_f1": 0.9125295508274232,
+        "threshold": 0.96
+      },
+      "locked candidates 0.4": {
+        "f1": 0.9508078994614003,
+        "precision": 0.9692532942898975,
+        "recall": 0.9330514446793516,
+        "worst_image_f1": 0.9466357308584686,
+        "threshold": 0.975
+      },
+      "locked errors 0.3": {
+        "f1": 0.9182389937106918,
+        "precision": 0.9665109034267912,
+        "recall": 0.8745595489781536,
+        "worst_image_f1": 0.9100998890122086,
+        "threshold": 0.975
+      },
+      "locked errors 0.4": {
+        "f1": 0.9700427960057061,
+        "precision": 0.9819494584837545,
+        "recall": 0.9584214235377027,
+        "worst_image_f1": 0.967816091954023,
+        "threshold": 0.93
+      },
+      "locked random 0.4": {
+        "f1": 0.9221471738357625,
+        "precision": 0.930416068866571,
+        "recall": 0.9140239605355884,
+        "worst_image_f1": 0.9169510807736063,
+        "threshold": 0.965
+      },
+      "mixed candidates 0.3": {
+        "f1": 0.8791055206149546,
+        "precision": 0.8717948717948718,
+        "recall": 0.8865398167723749,
+        "worst_image_f1": 0.8672936259143156,
+        "threshold": 0.99
+      },
+      "mixed candidates 0.4": {
+        "f1": 0.9093369418132612,
+        "precision": 0.874430709173715,
+        "recall": 0.9471458773784355,
+        "worst_image_f1": 0.8982880161127895,
+        "threshold": 0.99
+      },
+      "mixed errors 0.3": {
+        "f1": 0.8756218905472637,
+        "precision": 0.8831541218637993,
+        "recall": 0.8682170542635659,
+        "worst_image_f1": 0.8559322033898306,
+        "threshold": 0.9925
+      },
+      "mixed errors 0.4": {
+        "f1": 0.9160460392687881,
+        "precision": 0.8814332247557003,
+        "recall": 0.9534883720930233,
+        "worst_image_f1": 0.9096385542168675,
+        "threshold": 0.99
+      },
+      "mixed random 0.4": {
+        "f1": 0.8689927583936801,
+        "precision": 0.8153180975911056,
+        "recall": 0.9302325581395349,
+        "worst_image_f1": 0.8598930481283422,
+        "threshold": 0.9925
+      },
+      "differences": {
+        "1. mixed minus control, candidates at 30%": {
+          "difference": -0.038677891192361535,
+          "ci": [
+            -0.044987075840070334,
+            -0.028744176826246415
+          ],
+          "better_on": 0
+        },
+        "2. errors minus candidates, mixed at 30%": {
+          "difference": -0.0034836300676909238,
+          "ci": [
+            -0.011361422524485021,
+            0.006110356503080783
+          ],
+          "better_on": 1
+        },
+        "errors minus candidates, locked at 30%": {
+          "difference": 0.0001941572535070213,
+          "ci": [
+            -0.008879023307436174,
+            0.00526367466819222
+          ],
+          "better_on": 2
+        },
+        "control minus locked, candidates at 30%": {
+          "difference": -0.000261424649868669,
+          "ci": [
+            -0.0066982105652588775,
+            0.0035820673527819924
+          ],
+          "better_on": 2
+        },
+        "mixed minus locked, candidates at 30%": {
+          "difference": -0.038939315842230204,
+          "ci": [
+            -0.05168528640532921,
+            -0.0266538446127339
+          ],
+          "better_on": 0
+        },
+        "both ideas minus locked candidates at 30%": {
+          "difference": -0.04242294590992113,
+          "ci": [
+            -0.06304670892981423,
+            -0.02054348810965312
+          ],
+          "better_on": 0
+        },
+        "1. mixed minus control, candidates at 40%": {
+          "difference": -0.04871734087972435,
+          "ci": [
+            -0.05510181439568507,
+            -0.041161802849374096
+          ],
+          "better_on": 0
+        },
+        "2. errors minus candidates, mixed at 40%": {
+          "difference": 0.006709097455526947,
+          "ci": [
+            0.0036548817036622383,
+            0.011350538104077934
+          ],
+          "better_on": 3
+        },
+        "errors minus candidates, locked at 40%": {
+          "difference": 0.01923489654430577,
+          "ci": [
+            0.01828525462187991,
+            0.021180361095554323
+          ],
+          "better_on": 3
+        },
+        "control minus locked, candidates at 40%": {
+          "difference": 0.007246383231585218,
+          "ci": [
+            0.002958796025715915,
+            0.011761563724132396
+          ],
+          "better_on": 3
+        },
+        "mixed minus locked, candidates at 40%": {
+          "difference": -0.04147095764813913,
+          "ci": [
+            -0.05214301836996915,
+            -0.03454781877055657
+          ],
+          "better_on": 0
+        },
+        "both ideas minus locked candidates at 40%": {
+          "difference": -0.03476186019261218,
+          "ci": [
+            -0.04079248026589122,
+            -0.030892937066894333
+          ],
+          "better_on": 0
+        },
+        "candidates minus random at 40%, locked": {
+          "difference": 0.028660725625637817,
+          "ci": [
+            0.02277146001467356,
+            0.03324469429643184
+          ],
+          "better_on": 3
+        },
+        "candidates minus random at 40%, control": {
+          "difference": 0.054806877269483745,
+          "ci": [
+            0.05209371884346958,
+            0.06023661450060491
+          ],
+          "better_on": 3
+        },
+        "candidates minus random at 40%, mixed": {
+          "difference": 0.040344183419581126,
+          "ci": [
+            0.034429608623157026,
+            0.05219486395956985
+          ],
+          "better_on": 3
+        }
+      }
+    },
+    "pilot_22": {
+      "control candidates 0.3": {
+        "f1": 0.9163342431240815,
+        "precision": 0.9300021308331557,
+        "recall": 0.9030622801572522,
+        "worst_image_f1": 0.8981900452488688,
+        "threshold": 0.9925
+      },
+      "control candidates 0.4": {
+        "f1": 0.9460420688954374,
+        "precision": 0.9295127795527156,
+        "recall": 0.9631698737843989,
+        "worst_image_f1": 0.922543352601156,
+        "threshold": 0.9925
+      },
+      "control errors 0.3": {
+        "f1": 0.9128248113998324,
+        "precision": 0.9246444491615369,
+        "recall": 0.9013035381750466,
+        "worst_image_f1": 0.8981132075471698,
+        "threshold": 0.9925
+      },
+      "control errors 0.4": {
+        "f1": 0.9609624854053506,
+        "precision": 0.9433868234825077,
+        "recall": 0.979205462445686,
+        "worst_image_f1": 0.9359267734553776,
+        "threshold": 0.9825
+      },
+      "control random 0.4": {
+        "f1": 0.8873198568526937,
+        "precision": 0.8330911732655285,
+        "recall": 0.9490999379267536,
+        "worst_image_f1": 0.8625393494228751,
+        "threshold": 0.9925
+      },
+      "locked candidates 0.3": {
+        "f1": 0.9079965606190885,
+        "precision": 0.944755088347126,
+        "recall": 0.8739913097454997,
+        "worst_image_f1": 0.8861689106487148,
+        "threshold": 0.96
+      },
+      "locked candidates 0.4": {
+        "f1": 0.9420934247005284,
+        "precision": 0.9528092265368744,
+        "recall": 0.9316159735154148,
+        "worst_image_f1": 0.920332936979786,
+        "threshold": 0.975
+      },
+      "locked errors 0.3": {
+        "f1": 0.9125730361393638,
+        "precision": 0.9564527103651622,
+        "recall": 0.8725429339954479,
+        "worst_image_f1": 0.8807339449541285,
+        "threshold": 0.975
+      },
+      "locked errors 0.4": {
+        "f1": 0.9568947694852181,
+        "precision": 0.9561041107209254,
+        "recall": 0.957686737016346,
+        "worst_image_f1": 0.9327036599763873,
+        "threshold": 0.93
+      },
+      "locked random 0.4": {
+        "f1": 0.9083354972734354,
+        "precision": 0.911982479924914,
+        "recall": 0.9047175667287399,
+        "worst_image_f1": 0.8822055137844611,
+        "threshold": 0.965
+      },
+      "mixed candidates 0.3": {
+        "f1": 0.8696001607394013,
+        "precision": 0.8451474321421597,
+        "recall": 0.8955100351748396,
+        "worst_image_f1": 0.8435072142064373,
+        "threshold": 0.99
+      },
+      "mixed candidates 0.4": {
+        "f1": 0.9030421982335624,
+        "precision": 0.8588762366996453,
+        "recall": 0.951996689426857,
+        "worst_image_f1": 0.8816503800217155,
+        "threshold": 0.99
+      },
+      "mixed errors 0.3": {
+        "f1": 0.8728631384993346,
+        "precision": 0.8637560777957861,
+        "recall": 0.8821642871922202,
+        "worst_image_f1": 0.841717791411043,
+        "threshold": 0.9925
+      },
+      "mixed errors 0.4": {
+        "f1": 0.9050666927248742,
+        "precision": 0.8575131932228497,
+        "recall": 0.9582040140699358,
+        "worst_image_f1": 0.8717948717948718,
+        "threshold": 0.99
+      },
+      "mixed random 0.4": {
+        "f1": 0.8566287878787879,
+        "precision": 0.7897677667190501,
+        "recall": 0.935857645354852,
+        "worst_image_f1": 0.8349705304518664,
+        "threshold": 0.9925
+      },
+      "differences": {
+        "1. mixed minus control, candidates at 30%": {
+          "difference": -0.04673408238468024,
+          "ci": [
+            -0.05180756719359519,
+            -0.041908371196020096
+          ],
+          "better_on": 0
+        },
+        "2. errors minus candidates, mixed at 30%": {
+          "difference": 0.0032629777599333387,
+          "ci": [
+            -0.00024666404653431173,
+            0.006939852309350797
+          ],
+          "better_on": 12
+        },
+        "errors minus candidates, locked at 30%": {
+          "difference": 0.004576475520275292,
+          "ci": [
+            0.0010833813615164002,
+            0.008149305851987972
+          ],
+          "better_on": 14
+        },
+        "control minus locked, candidates at 30%": {
+          "difference": 0.008337682504993005,
+          "ci": [
+            0.0033019744987882516,
+            0.01346072801449596
+          ],
+          "better_on": 17
+        },
+        "mixed minus locked, candidates at 30%": {
+          "difference": -0.03839639987968724,
+          "ci": [
+            -0.04483388959013309,
+            -0.03200973159347495
+          ],
+          "better_on": 0
+        },
+        "both ideas minus locked candidates at 30%": {
+          "difference": -0.0351334221197539,
+          "ci": [
+            -0.04141879093402089,
+            -0.0290740399038066
+          ],
+          "better_on": 0
+        },
+        "1. mixed minus control, candidates at 40%": {
+          "difference": -0.04299987066187505,
+          "ci": [
+            -0.04776162248349407,
+            -0.038323669200893265
+          ],
+          "better_on": 0
+        },
+        "2. errors minus candidates, mixed at 40%": {
+          "difference": 0.0020244944913118124,
+          "ci": [
+            -0.0017542710390742067,
+            0.00595246195129443
+          ],
+          "better_on": 11
+        },
+        "errors minus candidates, locked at 40%": {
+          "difference": 0.014801344784689752,
+          "ci": [
+            0.011306585528596641,
+            0.01840090507586329
+          ],
+          "better_on": 21
+        },
+        "control minus locked, candidates at 40%": {
+          "difference": 0.0039486441949090345,
+          "ci": [
+            -0.0002038429168197935,
+            0.008055384153442594
+          ],
+          "better_on": 13
+        },
+        "mixed minus locked, candidates at 40%": {
+          "difference": -0.039051226466966016,
+          "ci": [
+            -0.044837518366972175,
+            -0.033710307939106086
+          ],
+          "better_on": 0
+        },
+        "both ideas minus locked candidates at 40%": {
+          "difference": -0.037026731975654203,
+          "ci": [
+            -0.04455920660908068,
+            -0.029850363879389403
+          ],
+          "better_on": 0
+        },
+        "candidates minus random at 40%, locked": {
+          "difference": 0.03375792742709294,
+          "ci": [
+            0.02925713936486174,
+            0.03832385654844294
+          ],
+          "better_on": 22
+        },
+        "candidates minus random at 40%, control": {
+          "difference": 0.05872221204274375,
+          "ci": [
+            0.05433903803957414,
+            0.06319734174921816
+          ],
+          "better_on": 22
+        },
+        "candidates minus random at 40%, mixed": {
+          "difference": 0.04641341035477442,
+          "ci": [
+            0.042237807574510906,
+            0.05062929105017656
+          ],
+          "better_on": 22
+        }
+      }
+    },
+    "final_18": {
+      "control candidates 0.3": {
+        "f1": 0.9184339314845025,
+        "precision": 0.9327131387791513,
+        "recall": 0.9045853417377333,
+        "worst_image_f1": 0.8941798941798942,
+        "threshold": 0.9925
+      },
+      "control candidates 0.4": {
+        "f1": 0.9448204377781843,
+        "precision": 0.9323706377858002,
+        "recall": 0.9576072178964281,
+        "worst_image_f1": 0.921875,
+        "threshold": 0.9925
+      },
+      "control errors 0.3": {
+        "f1": 0.9159827078503853,
+        "precision": 0.928843710292249,
+        "recall": 0.903472994685453,
+        "worst_image_f1": 0.8903566710700133,
+        "threshold": 0.9925
+      },
+      "control errors 0.4": {
+        "f1": 0.9604918731356913,
+        "precision": 0.9463771593090211,
+        "recall": 0.975033988382153,
+        "worst_image_f1": 0.9361702127659575,
+        "threshold": 0.9825
+      },
+      "control random 0.4": {
+        "f1": 0.8899965225454967,
+        "precision": 0.8379351740696278,
+        "recall": 0.9489556297120257,
+        "worst_image_f1": 0.8605482717520858,
+        "threshold": 0.9925
+      },
+      "locked candidates 0.3": {
+        "f1": 0.9105222734254992,
+        "precision": 0.9442453205894066,
+        "recall": 0.8791249536522061,
+        "worst_image_f1": 0.8803088803088803,
+        "threshold": 0.96
+      },
+      "locked candidates 0.4": {
+        "f1": 0.9439357832685313,
+        "precision": 0.958115849777212,
+        "recall": 0.9301693239401805,
+        "worst_image_f1": 0.926829268292683,
+        "threshold": 0.975
+      },
+      "locked errors 0.3": {
+        "f1": 0.9127101720028346,
+        "precision": 0.9531754574811625,
+        "recall": 0.8755407242615252,
+        "worst_image_f1": 0.8894668400520156,
+        "threshold": 0.975
+      },
+      "locked errors 0.4": {
+        "f1": 0.9593224530168151,
+        "precision": 0.959678416821274,
+        "recall": 0.9589667531825485,
+        "worst_image_f1": 0.9382093316519546,
+        "threshold": 0.93
+      },
+      "locked random 0.4": {
+        "f1": 0.9086502609992543,
+        "precision": 0.9137607799025121,
+        "recall": 0.903596588802373,
+        "worst_image_f1": 0.8854041013268998,
+        "threshold": 0.965
+      },
+      "mixed candidates 0.3": {
+        "f1": 0.8694193084436986,
+        "precision": 0.8438808748255002,
+        "recall": 0.896551724137931,
+        "worst_image_f1": 0.8331242158092849,
+        "threshold": 0.99
+      },
+      "mixed candidates 0.4": {
+        "f1": 0.9016364596163998,
+        "precision": 0.8580040187541862,
+        "recall": 0.949944382647386,
+        "worst_image_f1": 0.8657047724750278,
+        "threshold": 0.99
+      },
+      "mixed errors 0.3": {
+        "f1": 0.8729769494850417,
+        "precision": 0.8660746867777642,
+        "recall": 0.8799901124706464,
+        "worst_image_f1": 0.8379746835443038,
+        "threshold": 0.9925
+      },
+      "mixed errors 0.4": {
+        "f1": 0.9022442436607403,
+        "precision": 0.8538172992056487,
+        "recall": 0.9564948708441479,
+        "worst_image_f1": 0.8495197438633938,
+        "threshold": 0.99
+      },
+      "mixed random 0.4": {
+        "f1": 0.8588922274505357,
+        "precision": 0.7933598659405111,
+        "recall": 0.9362254356692622,
+        "worst_image_f1": 0.819672131147541,
+        "threshold": 0.9925
+      },
+      "differences": {
+        "1. mixed minus control, candidates at 30%": {
+          "difference": -0.04901462304080384,
+          "ci": [
+            -0.05417336933603921,
+            -0.043628403005491645
+          ],
+          "better_on": 0
+        },
+        "2. errors minus candidates, mixed at 30%": {
+          "difference": 0.0035576410413430404,
+          "ci": [
+            -0.00043443577420737556,
+            0.007482885104998925
+          ],
+          "better_on": 13
+        },
+        "errors minus candidates, locked at 30%": {
+          "difference": 0.0021878985773353676,
+          "ci": [
+            -0.0013290008732401964,
+            0.006105574358784677
+          ],
+          "better_on": 10
+        },
+        "control minus locked, candidates at 30%": {
+          "difference": 0.00791165805900329,
+          "ci": [
+            0.0033636748092954805,
+            0.012827908042893087
+          ],
+          "better_on": 15
+        },
+        "mixed minus locked, candidates at 30%": {
+          "difference": -0.04110296498180055,
+          "ci": [
+            -0.04966019055151301,
+            -0.03224524763655893
+          ],
+          "better_on": 0
+        },
+        "both ideas minus locked candidates at 30%": {
+          "difference": -0.03754532394045751,
+          "ci": [
+            -0.04587636831985758,
+            -0.028992132630747812
+          ],
+          "better_on": 0
+        },
+        "1. mixed minus control, candidates at 40%": {
+          "difference": -0.04318397816178443,
+          "ci": [
+            -0.05015754761522518,
+            -0.036209552954697646
+          ],
+          "better_on": 0
+        },
+        "2. errors minus candidates, mixed at 40%": {
+          "difference": 0.0006077840443404758,
+          "ci": [
+            -0.0035601175049676443,
+            0.004846255335038158
+          ],
+          "better_on": 8
+        },
+        "errors minus candidates, locked at 40%": {
+          "difference": 0.015386669748283732,
+          "ci": [
+            0.012891268100966063,
+            0.01816493398806762
+          ],
+          "better_on": 18
+        },
+        "control minus locked, candidates at 40%": {
+          "difference": 0.0008846545096529157,
+          "ci": [
+            -0.00471151409735803,
+            0.007040266943263992
+          ],
+          "better_on": 9
+        },
+        "mixed minus locked, candidates at 40%": {
+          "difference": -0.042299323652131515,
+          "ci": [
+            -0.0525058160336153,
+            -0.03156378168055158
+          ],
+          "better_on": 0
+        },
+        "both ideas minus locked candidates at 40%": {
+          "difference": -0.04169153960779104,
+          "ci": [
+            -0.05274910805143784,
+            -0.030746165973190596
+          ],
+          "better_on": 0
+        },
+        "candidates minus random at 40%, locked": {
+          "difference": 0.03528552226927706,
+          "ci": [
+            0.032056209477078254,
+            0.03867240843835696
+          ],
+          "better_on": 18
+        },
+        "candidates minus random at 40%, control": {
+          "difference": 0.05482391523268759,
+          "ci": [
+            0.048970966139010384,
+            0.06109456472848403
+          ],
+          "better_on": 18
+        },
+        "candidates minus random at 40%, mixed": {
+          "difference": 0.04274423216586409,
+          "ci": [
+            0.03525730862263491,
+            0.051202200045805626
+          ],
+          "better_on": 18
+        }
+      }
+    }
+  }
+}
