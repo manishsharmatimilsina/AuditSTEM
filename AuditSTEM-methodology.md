@@ -10,7 +10,7 @@ The current application includes accounts, dataset import/upload, queued trainin
 
 The bundled pilot uses a compact three-level U-Net with channels 16/32/64, 128-pixel training patches, 10 epochs of 100 batches, and three full-observation warm-up epochs. Its threshold was selected by mean F1 on three declared validation images, rather than the stricter proposed 10-FP/MP operating point below. The reconstruction control is interpolation plus the shared detector. Adaptive acquisition has since been implemented and tested on 18 reserved images (see [PITCH.md](PITCH.md)). Formal stopping guarantees and a reproduced FSHNet comparator remain research extensions. The original proposed protocol remains below so these differences are explicit.
 
-The first frozen evaluation used 22 held-out images and one mask seed. See the [measured results](var/benchmarks/heldout-initial/RESULTS.md), [bundled checkpoint metadata](bundled-models/metadata.json) and [actual training configuration](var/checkpoints/improved/training-result.json). No model or threshold was tuned on that test. API providers are integrated and tested with mocks; a live provider request needs the user's configured API key.
+The first frozen evaluation used 22 held-out images and one mask seed. See the measured results (not included here), [bundled checkpoint metadata](bundled-models/metadata.json) and actual training configuration (not included here). No model or threshold was tuned on that test. API providers are integrated and tested with mocks; a live provider request needs the user's configured API key.
 
 ## 1. Product decision and scientific question
 
@@ -106,7 +106,7 @@ Track both **unique observed positions** and **total acquisition events**. Charg
 
 ## 4. Dataset preparation and reference definition
 
-The complete local audit inspected 107 grayscale 1024 x 1024 images, 107 RGB masks and 107 box files with 16,030 class-0 annotations. Dataset revision: `8f4a987c78af743098459e5d467f2c1b5f5c11b3`. See the [full provenance audit](data-quality-audit/1.25-dataset-provenance.md) and [pinned source directory](https://huggingface.co/datasets/gary23ai/EMSeek/tree/8f4a987c78af743098459e5d467f2c1b5f5c11b3/atomic_defects/WSe2).
+The complete local audit inspected 107 grayscale 1024 x 1024 images, 107 RGB masks and 107 box files with 16,030 class-0 annotations. Dataset revision: `8f4a987c78af743098459e5d467f2c1b5f5c11b3`. See the full provenance audit (not included here) and [pinned source directory](https://huggingface.co/datasets/gary23ai/EMSeek/tree/8f4a987c78af743098459e5d467f2c1b5f5c11b3/atomic_defects/WSe2).
 
 Use the supplied box centers as the canonical localization targets. The masks contain blue and green markers, but their species mapping is unresolved. The union of nonblack mask components reproduces the boxes; touching colors can merge into one target. Preserve this convention rather than silently introducing different object counts. Report predicted annotated-defect locations without assigning chemical species.
 
@@ -135,7 +135,7 @@ The model produces a defect-score heatmap, not an estimated intensity image. Con
 
 ### Proposed starting configuration
 
-These values are initial engineering settings, not validated hyperparameters. They are also recorded in [experiment-plan.yaml](auditstem-methodology/experiment-plan.yaml).
+These values are initial engineering settings, not validated hyperparameters. They are also recorded in experiment-plan.yaml (not included here).
 
 | Setting | Initial choice |
 | --- | --- |
