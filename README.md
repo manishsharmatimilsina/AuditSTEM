@@ -42,7 +42,6 @@ The detector did not carry over to images recorded on another day, even with eve
 
 | | |
 | --- | --- |
-| [AuditSTEM-summary.pdf](AuditSTEM-summary.pdf) | Short project summary |
 | [PITCH.md](PITCH.md) | Findings, related work, failures and limits |
 | [AuditSTEM-results.ipynb](AuditSTEM-results.ipynb) | Every result, plus one success and one failure re-run live |
 | [accuracy/](accuracy/) | Training and evaluation code |

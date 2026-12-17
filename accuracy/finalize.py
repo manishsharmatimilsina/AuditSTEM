@@ -19,7 +19,6 @@ bundle(ROOT/"accuracy"/f"v2-{recon}"/"model.pt", B/"wse2-v2-reconstruction.pt", 
 meta = bundle(ROOT/"accuracy/v2-normalized/model.pt", B/"wse2-v2.pt", model_name="WSe2 sparse detector v2", threshold=ops["direct"]["0.4"]["threshold"],
               reconstruction_companion="wse2-v2-reconstruction.pt", supported_methods=["direct","reconstruction","adaptive","full"])
 row = {(s["arm"], s["fraction"]): s for s in R["summary"]}; a = row[(adaptive, .4)]
-if not (B/"pilot-metadata.json").exists(): shutil.copy(B/"metadata.json", B/"pilot-metadata.json")
 (B/"metadata.json").write_text(json.dumps({"name": "WSe2 detector v2 - confirmed on 18 reserved images", "file": "wse2-v2.pt",
     "sha256": hashlib.sha256((B/"wse2-v2.pt").read_bytes()).hexdigest(),
     "companion_sha256": hashlib.sha256((B/"wse2-v2-reconstruction.pt").read_bytes()).hexdigest(),

@@ -23,7 +23,7 @@ def install_bundled_checkpoint():
     directory=settings.BASE_DIR/'bundled-models'
     metadata_path=directory/'metadata.json'
     if not metadata_path.exists():return None
-    model_path=directory/json.loads(metadata_path.read_text(encoding='utf-8')).get('file','wse2-pilot.pt')
+    model_path=directory/json.loads(metadata_path.read_text(encoding='utf-8')).get('file','wse2-v2.pt')
     if not model_path.exists():return None
     existing=Checkpoint.objects.filter(path=str(model_path.resolve())).first()
     if existing:return existing

@@ -138,7 +138,7 @@ class ProductIntegrationTests(TestCase):
     def test_artifact_endpoint_rejects_paths_outside_artifact_store(self):
         experiment = self.create_experiment()
         run = experiment.runs.get()
-        run.result = {"artifacts": {"observed": str(Path(settings.BASE_DIR) / "AuditSTEM-methodology.md")}}
+        run.result = {"artifacts": {"observed": str(Path(settings.BASE_DIR) / "README.md")}}
         run.save(update_fields=["result"])
         self.assertEqual(self.client.get(f"/api/runs/{run.pk}/artifacts/observed/").status_code, 404)
 
